@@ -27,3 +27,12 @@ section.pub-title + section#section-collection .sm\:mt-20 {
 .tmb-logo-dark{display:none!important}
 html.dark .tmb-logo-dark{display:block!important}
 html.dark .tmb-logo-light{display:none!important}
+
+/* TMB hero side-by-side slide-in, same as SAPoLSN 2026-12-19 */
+.tmb-hero{display:flex;align-items:center;gap:2.5rem;max-width:1100px;margin:0 auto;padding:2.5rem 1rem 1rem}
+.tmb-hero-logo{flex:1 1 46%;animation:tmb-slide-left .8s ease both}
+.tmb-hero-text{flex:1 1 54%;font-size:1.15rem;line-height:1.65;animation:tmb-slide-right .8s ease both}
+.tmb-hero-logo img{width:100%;height:auto;margin:0 auto}
+@keyframes tmb-slide-left{from{opacity:0;transform:translateX(-32px)}to{opacity:1;transform:none}}
+@keyframes tmb-slide-right{from{opacity:0;transform:translateX(32px)}to{opacity:1;transform:none}}
+@media (max-width:767px){.tmb-hero{flex-direction:column;gap:1rem;text-align:center}}
