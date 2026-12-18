@@ -1,0 +1,6 @@
+---
+title: "Imogen Kavanagh"
+---
+
+<p><img alt="Imogen Kavanagh" src="../../media-migrated/44c530009f-imogen_kavanagh.jpg" style="max-width:300px;height:auto" width="300"/></p>
+<p>Imogen worked as an Administrative Assistant for the Theory and Method in Biosciences team. She graduated from Sydney University with a Bachelor of Arts majoring in History and Anthropology. She received a Masters in Applied Linguistics (TESOL) from Macquarie University which led to teaching at the Centre of Macquarie English for ten years and benchmarking at two Universities in Scotland. She was a research assistant in the Department of Linguistics and taught Academic Communication to Undergraduate students at Macquarie University. Moving into professional staff roles has involved managing and editing grant applications, publications and reports. At the University of Sydney’s DVC Research Office, she supported the recent submissions for ERA and Impact &amp; Engagement. Employed as a Research Assistant, she edited narratives to showcase the University&#x27;s research impact. She is currently the administration assistant to the TMB team while casual teaching at the Centre of English Teaching at the University of Sydney.</p>

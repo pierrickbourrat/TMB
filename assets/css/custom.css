@@ -1,0 +1,29 @@
+section.pub-title .flex .mb-6 {
+  font-size: 3.5rem !important;
+  margin-bottom: 0rem !important;
+  font-weight: bold;
+  line-height: 1.2;
+}
+/* Target only the collection section after pub-title on publications page */
+section.pub-title + section#section-collection .mt-16 {
+  margin-top: 0.0rem !important;  /* ~8px */
+}
+section.pub-title + section#section-collection .sm\:mt-20 {
+  margin-top: 0.0rem !important;  /* Override responsive variant */
+}/* People cards 2026-12-18 */
+.people-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.25rem;margin:1rem 0 2.5rem}
+.person-card{background:rgba(127,127,127,.08);border:1px solid rgba(127,127,127,.25);border-radius:1rem;padding:1.25rem;text-align:center;box-shadow:0 2px 10px rgba(0,0,0,.12)}
+.person-card img{width:140px;height:140px;object-fit:cover;border-radius:9999px;margin:0 auto .8rem;display:block}
+.person-initials{width:140px;height:140px;border-radius:9999px;margin:0 auto .8rem;display:flex;align-items:center;justify-content:center;font-size:2.6rem;font-weight:700;background:linear-gradient(135deg,#2563eb,#16a34a);color:#fff}
+.person-card h4{font-size:1.05rem;font-weight:700;margin:.2rem 0 .5rem;line-height:1.3}
+.person-card p{font-size:.9rem;line-height:1.5;opacity:.85;margin:0;text-align:left}
+.people-widget{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1.25rem;justify-items:stretch}
+.people-widget>.col-md-12{grid-column:1/-1;text-align:center;margin-top:1.5rem}
+.people-person{width:auto!important;background:rgba(127,127,127,.08);border:1px solid rgba(127,127,127,.25);border-radius:1rem;padding:1.25rem 1rem;text-align:center;box-shadow:0 2px 10px rgba(0,0,0,.12)}
+.people-person img.avatar{width:130px;height:130px;object-fit:cover;border-radius:9999px;margin:0 auto .7rem;display:block;max-width:130px}
+.people-person .person-initials{width:130px;height:130px}
+.network-icon{display:none!important}
+/* TMB logo dark version 2026-12-19 */
+.tmb-logo-dark{display:none!important}
+html.dark .tmb-logo-dark{display:block!important}
+html.dark .tmb-logo-light{display:none!important}
