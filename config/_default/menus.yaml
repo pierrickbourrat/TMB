@@ -17,6 +17,3 @@ main:
   - name: SAPoLSN
     url: https://sapolsn.com/
     weight: 80
-  - name: Pierrick
-    url: https://pierrickbourrat.com/
-    weight: 90
