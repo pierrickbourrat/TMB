@@ -12,7 +12,7 @@ cascade:
 <h3>Co-Leads</h3>
 <div class="people-grid">
 <div class="person-card"><img alt="Paul Griffiths" loading="lazy" src="../media-migrated/3dcd6b68f1-Paul-E.-Griffiths-2018.jpg"/><h4><a href="90/">Paul Griffiths</a></h4><p>Emeritus Professor Paul Griffiths was formerly Challis Professor of Philosophy at the University of Sydney. He is a Fellow of the Australian Academy of the Humanities, the American Association for the Advancement of Science, and the Royal Society of NSW, and was awarded the RSNSW Medal for History…</p></div>
-<div class="person-card"><img alt="Pierrick Bourrat" loading="lazy" src="../media-migrated/pierrick-bourrat-current.jpg"/><h4><a href="pierrick-bourrat/">Pierrick Bourrat</a></h4><p>Pierrick is an Australian Research Council DECRA Fellow and Senior Lecturer in Philosophy at Macquarie University. He has a dual background in Evolutionary Biology (MSc, Montpellier, France) and Philosophy of Science (MA, Paris). He received his PhD in Philosophy from the University of Sydney in…</p></div>
+<div class="person-card"><img alt="Pierrick Bourrat" loading="lazy" src="../media-migrated/pierrick-bourrat-current.jpg"/><h4><a href="pierrick-bourrat/">Pierrick Bourrat</a></h4><p>Pierrick is an Associate Professor at Macquarie University, Sydney, Australia. He specialises in philosophy of biology. Together with Paul Griffiths, he heads the Theory and Method in Biosciences group. He co-founded the Sino-Australian Philosophy of…</p></div>
 </div>
 
 <h3>Staff</h3>
