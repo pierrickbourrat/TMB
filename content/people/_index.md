@@ -25,6 +25,7 @@ cascade:
 
 <h3>Students</h3>
 <div class="people-grid">
+<div class="person-card"><img alt="Kunmin Chen" loading="lazy" src="../media-migrated/kunmin_chen.jpg"/><h4><a href="kunmin-chen/">Kunmin Chen</a></h4><p>Kunmin Chen works in the philosophy of biology and the philosophy of psychology. His research focuses on the evolution and development of moral cognition, with a particular interest in prepared learning and developmental constraints.</p></div>
 <div class="person-card"><img alt="Kangqiao Wang" loading="lazy" src="../media-migrated/dc3e515f8d-avatar_huf54522557bd15add4c70eb1ee0f8530e_667358_270x270_fill_q75_lanczos_center.jpg"/><h4><a href="kangqiao-wang/">Kangqiao Wang</a></h4><p>Kangqiao is a PhD candidate in the Discipline of Philosophy, School of Humanities, Macquarie University. He is broadly interested in the philosophy of biology, with a particular focus on the application of mathematics. He is currently working on mathematical models of social evolution (i.e., the…</p></div>
 </div>
 
