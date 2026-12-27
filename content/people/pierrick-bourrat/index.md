@@ -8,7 +8,7 @@ title: "Pierrick Bourrat"
 <p>His work focuses on core concepts of evolutionary theory, such as fitness and heritability, as well as evolutionary transitions in individuality.</p>
 <p>His other interests include causation, the interplay between biological and cultural evolution and the evolution of religious beliefs.</p>
 
-<p><a href="../../publications/">Publications</a></p>
+<p></p>
 
 <!-- TMB-PUBS-START -->
 
