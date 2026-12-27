@@ -46,3 +46,21 @@ article main .prose>h3:first-child{margin-top:.5rem}
 /* Hide docs sidebar + search-modal attribution (Premium licence held) */
 .hb-sidebar-container{display:none!important}
 a[href="https://hugoblox.com"]{display:none!important}
+
+/* Uniform people profiles 2026-12-28 */
+.profile-head{display:flex;gap:1.75rem;align-items:center;margin:1rem 0 1.75rem;flex-wrap:wrap}
+.profile-avatar{width:190px;height:190px;object-fit:cover;border-radius:9999px;flex:none;box-shadow:0 4px 18px rgba(0,0,0,.18)}
+.profile-role{font-size:1.35rem;font-weight:700;margin:0 0 .25rem}
+.profile-org{font-size:1.05rem;opacity:.8;margin:0 0 .9rem}
+.profile-links{display:flex;gap:.5rem;flex-wrap:wrap}
+.profile-link{border:1px solid rgba(127,127,127,.45);border-radius:9999px;padding:.32rem .85rem;font-size:.92rem;text-decoration:none!important}
+.profile-link:hover{background:rgba(127,127,127,.15)}
+.person-card{position:relative;cursor:pointer}.person-card h4 a::after{content:'';position:absolute;inset:0}.person-card a:not(h4 a),.person-card .network-icon{position:relative;z-index:2}
+.profile-cols{display:grid;grid-template-columns:1fr 1.4fr;gap:2rem;margin-top:2rem}
+.profile-cols h3{font-size:1.25rem!important;margin-bottom:.6rem}
+.profile-interests,.profile-edu{list-style:none;padding:0;margin:0}
+.profile-interests li{padding:.18rem 0}
+.profile-edu li{padding:.35rem 0;border-bottom:1px solid rgba(127,127,127,.18)}
+.edu-course{display:block;font-weight:600}
+.edu-inst{display:block;opacity:.8;font-size:.95rem}
+@media(max-width:640px){.profile-head{flex-direction:column;text-align:center;justify-content:center}.profile-links{justify-content:center}.profile-cols{grid-template-columns:1fr}}

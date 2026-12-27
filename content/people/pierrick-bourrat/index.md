@@ -1,14 +1,20 @@
 ---
 title: "Pierrick Bourrat"
+role: "Associate Professor"
+organisations: ["Macquarie University"]
+social: [{label: "Email", url: "mailto:pierrick.bourrat@mq.edu.au"}, {label: "Website", url: "https://pierrickbourrat.com/"}, {label: "Google Scholar", url: "https://scholar.google.com/citations?user=OdPTjCsAAAAJ&hl=en"}, {label: "ORCID", url: "https://orcid.org/0000-0002-4465-6015"}, {label: "PhilPeople", url: "https://philpeople.org/profiles/pierrick-bourrat-1"}, {label: "X", url: "https://x.com/pierrickbourrat"}]
+interests: ["Evolutionary theory", "Natural selection", "Levels of selection", "Individuality", "Causation"]
+education: [{course: "PhD in Philosophy, 2015", institution: "The University of Sydney"}, {course: "MA in Philosophy, 2009", institution: "University Paris Diderot"}, {course: "MSc in Evolutionary Biology & Ecology, 2008", institution: "The University of Montpellier"}, {course: "BSc in Biology, 2006", institution: "University Blaise Pascal (Clermont-Ferrand)"}]
 ---
 
-<p><img alt="Pierrick Bourrat" src="../../media-migrated/pierrick-bourrat-current.jpg" style="max-width:300px;height:auto" width="300"/></p>
+<div class="profile-head"><img class="profile-avatar" alt="Pierrick Bourrat" src="../../media-migrated/pierrick-bourrat-current.jpg"/><div><p class="profile-role">Associate Professor</p><p class="profile-org">Macquarie University</p><div class="profile-links"><a class="profile-link" href="mailto:pierrick.bourrat@mq.edu.au">Email</a><a class="profile-link" href="https://pierrickbourrat.com/">Website</a><a class="profile-link" href="https://scholar.google.com/citations?user=OdPTjCsAAAAJ&amp;hl=en">Google Scholar</a><a class="profile-link" href="https://orcid.org/0000-0002-4465-6015">ORCID</a><a class="profile-link" href="https://philpeople.org/profiles/pierrick-bourrat-1">PhilPeople</a><a class="profile-link" href="https://x.com/pierrickbourrat">X</a></div></div></div>
+
 <p>Pierrick is an Associate Professor at Macquarie University, Sydney, Australia. He specialises in philosophy of biology. Together with Paul Griffiths, he heads the <a href="https://tmbiosci.org/">Theory and Method in Biosciences</a> group. He co-founded the <a href="https://sapolsn.com/">Sino-Australian Philosophy of Life Sciences Network (SAPoLSN)</a> with Qiaoying Lu (Peking University) and Mingjung Zhang (Fudan University).</p>
 <p>Previously, he was a DECRA Fellow. From 2017 to 2020 he was a Macquarie University Research Fellow. He completed a PhD in philosophy of biology at the University of Sydney in 2015.</p>
 <p>His work focuses on core concepts of evolutionary theory, such as fitness and heritability, as well as evolutionary transitions in individuality.</p>
 <p>His other interests include causation, the interplay between biological and cultural evolution and the evolution of religious beliefs.</p>
 
-<p></p>
+<div class="profile-cols"><div><h3>Interests</h3><ul class="profile-interests"><li>Evolutionary theory</li><li>Natural selection</li><li>Levels of selection</li><li>Individuality</li><li>Causation</li></ul></div><div><h3>Education</h3><ul class="profile-edu"><li><span class="edu-course">PhD in Philosophy, 2015</span><span class="edu-inst">The University of Sydney</span></li><li><span class="edu-course">MA in Philosophy, 2009</span><span class="edu-inst">University Paris Diderot</span></li><li><span class="edu-course">MSc in Evolutionary Biology &amp; Ecology, 2008</span><span class="edu-inst">The University of Montpellier</span></li><li><span class="edu-course">BSc in Biology, 2006</span><span class="edu-inst">University Blaise Pascal (Clermont-Ferrand)</span></li></ul></div></div>
 
 <!-- TMB-PUBS-START -->
 

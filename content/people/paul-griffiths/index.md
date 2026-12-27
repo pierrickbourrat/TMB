@@ -1,12 +1,17 @@
 ---
 title: "Paul Griffiths"
-aliases: ["/people/90/"]
+role: "Emeritus Professor"
+organisations: ["University of Sydney & Macquarie University"]
+social: [{label: "Email", url: "mailto:paul.griffiths@sydney.edu.au"}, {label: "Google Scholar", url: "https://scholar.google.nl/citations?user=F-BUztYAAAAJ&hl=en"}]
+interests: ["Philosophy of Science", "Philosophy of Biology", "Philosophy of Medicine", "Philosophy and History of Genetics", "Philosophy and History of Animal Behaviour", "Developmental Systems Theory", "Biological Classification"]
+education: [{course: "PhD, 1989", institution: "Australian National University"}, {course: "BA Hons, 1984", institution: "Trinity Hall, University of Cambridge"}]
 ---
 
-<p><img alt="Paul Griffiths" src="../../media-migrated/3dcd6b68f1-Paul-E.-Griffiths-2018.jpg" style="max-width:300px;height:auto" width="300"/></p>
+<div class="profile-head"><img class="profile-avatar" alt="Paul Griffiths" src="../../media-migrated/3dcd6b68f1-Paul-E.-Griffiths-2018.jpg"/><div><p class="profile-role">Emeritus Professor</p><p class="profile-org">University of Sydney &amp; Macquarie University</p><div class="profile-links"><a class="profile-link" href="mailto:paul.griffiths@sydney.edu.au">Email</a><a class="profile-link" href="https://scholar.google.nl/citations?user=F-BUztYAAAAJ&amp;hl=en">Google Scholar</a></div></div></div>
+
 <p>Emeritus Professor Paul Griffiths was formerly Challis Professor of Philosophy at the University of Sydney. He is a Fellow of the Australian Academy of the Humanities, the American Association for the Advancement of Science, and the Royal Society of NSW, and was awarded the RSNSW Medal for History and Philosophy of Science in 2019. He has been both a Laureate Fellow (2018) and a Federation Fellow (2007) of the Australian Research Council, each at the time the highest level of award available to an individual researcher in Australia. Trained in philosophy of science at University of Cambridge and Australian National University, he specializes in assembling multi-disciplinary teams of philosophers and STEM researchers to address conceptual and theoretical questions in the life sciences. He played a substantial role in the establishment of the Charles Perkins Centre, the first and largest of Sydney’s multi-disciplinary institutes (MDIs) and was a member of its Executive from 2012-23. Paul co-leads the Theory and Method in Biosciences group with Pierrick Bourrat.</p>
 
-<p></p>
+<div class="profile-cols"><div><h3>Interests</h3><ul class="profile-interests"><li>Philosophy of Science</li><li>Philosophy of Biology</li><li>Philosophy of Medicine</li><li>Philosophy and History of Genetics</li><li>Philosophy and History of Animal Behaviour</li><li>Developmental Systems Theory</li><li>Biological Classification</li></ul></div><div><h3>Education</h3><ul class="profile-edu"><li><span class="edu-course">PhD, 1989</span><span class="edu-inst">Australian National University</span></li><li><span class="edu-course">BA Hons, 1984</span><span class="edu-inst">Trinity Hall, University of Cambridge</span></li></ul></div></div>
 
 <!-- TMB-PUBS-START -->
 
