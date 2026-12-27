@@ -1,5 +1,6 @@
 ---
 title: "Paul Griffiths"
+aliases: ["/people/90/"]
 ---
 
 <p><img alt="Paul Griffiths" src="../../media-migrated/3dcd6b68f1-Paul-E.-Griffiths-2018.jpg" style="max-width:300px;height:auto" width="300"/></p>
