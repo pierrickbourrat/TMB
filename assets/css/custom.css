@@ -72,3 +72,9 @@ a[href="https://hugoblox.com"]{display:none!important}
 .navbar-brand::before{content:"";width:34px;height:34px;flex:none;background:url(/media/tmb-emblem.svg?v=1) center/contain no-repeat}
 html.dark .navbar-brand::before{background-image:url(/media/tmb-emblem-dark.svg?v=1)}
 @media (max-width:767px){.navbar-brand::before{width:30px;height:30px}}
+/* Whole people card clickable fix 2026-12-28: overlay above bio text, icons above overlay */
+.person-card{position:relative!important;isolation:isolate;cursor:pointer}
+.person-card h4 a::after{content:'';position:absolute;inset:0;z-index:1}
+.person-card img,.person-card p,.person-card .person-initials{pointer-events:none}
+.person-card .network-icon{position:relative;z-index:2;pointer-events:auto}
+.person-card .network-icon a{position:relative;z-index:3;pointer-events:auto}
