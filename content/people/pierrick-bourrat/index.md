@@ -68,7 +68,7 @@ title: "Pierrick Bourrat"
 - Pierrick Bourrat (2021). <a href="https://doi.org/10.1016/j.shpsa.2021.09.007">Function, persistence, and selection: Generalizing the selected-effect account of function adequately</a>. <i>Studies in History and Philosophy of Science Part A, 90, 61-67</i>. doi:10.1016/j.shpsa.2021.09.007
 - Guilhem Doulcier, Katrin Hammerschmidt, Pierrick Bourrat (2021). <a href="https://doi.org/10.1101/2020.10.23.352948">Life history tradeoffs, division of labor and evolutionary transitions in individuality</a>. <i>2020.10.23.352948</i>. doi:10.1101/2020.10.23.352948
 - Pierrick Bourrat (2021). <a href="https://doi.org/10.3390/e23060690">Measuring Causal Invariance Formally</a>. <i>Entropy (Basel, Switzerland), 23(6), 690</i>. doi:10.3390/e23060690
-- Pierrick Bourrat (2021). <a href="http://www.thebsps.org/reviewofbooks/bourrat-on-jablonka-and-lamb/">Review of &lt;i&gt;Inheritance Systems and the Extended Evolutionary Synthesis&lt;/i&gt; by Eva Jablonka and Marion Lamb</a>. <i>BJPS Review of Books</i>.
+- Pierrick Bourrat (2021). <a href="http://www.thebsps.org/reviewofbooks/bourrat-on-jablonka-and-lamb/">Review of <i>Inheritance Systems and the Extended Evolutionary Synthesis</i> by Eva Jablonka and Marion Lamb</a>. <i>BJPS Review of Books</i>.
 - Guilhem Doulcier, Peter Takacs, Pierrick Bourrat (2021). <a href="https://doi.org/10.1002/bies.202000157">Taming fitness: Organism-environment interdependencies preclude long-term fitness forecasting</a>. <i>BioEssays, 43(1), 2000157</i>. doi:10.1002/bies.202000157
 - Pierrick Bourrat (2021). <a href="https://doi.org/10.1007/s11229-019-02307-5">Transitions in evolution: a formal analysis</a>. <i>Synthese, 198(4), 3699-3731</i>. doi:10.1007/s11229-019-02307-5
 
@@ -102,7 +102,7 @@ title: "Pierrick Bourrat"
 - Pierrick Bourrat, Qiaoying Lu (2017). <a href="https://doi.org/10/gd2zfv">Dissolving the missing heritability problem</a>. <i>Philosophy of Science, 84(5), 1055-1067</i>. doi:10/gd2zfv
 - Pierrick Bourrat (2017). Explaining drift from a deterministic setting. <i>Biological Theory, 12(1), 27-38</i>.
 - Kate E. Lynch, Pierrick Bourrat (2017). <a href="https://doi.org/10.1086/688933">Interpreting heritability causally</a>. <i>Philosophy of Science, 84(1)</i>. doi:10.1086/688933
-- Pierrick Bourrat (2017). <a href="https://ndpr.nd.edu/news/biological-individuality-integrating-scientific-philosophical-and-historical-perspectives/">Review of &lt;i&gt;Biological Individuality: Integrating Scientific, Philosophical, and Historical Perspectives&lt;/i&gt;</a>. <i>Notre Dame Philosophical Reviews</i>.
+- Pierrick Bourrat (2017). <a href="https://ndpr.nd.edu/news/biological-individuality-integrating-scientific-philosophical-and-historical-perspectives/">Review of <i>Biological Individuality: Integrating Scientific, Philosophical, and Historical Perspectives</i></a>. <i>Notre Dame Philosophical Reviews</i>.
 - Pierrick Bourrat (2017). Review of Michaelis Michael &quot;Evolution by Natural Selection&quot;. <i>Australasian Journal of Philosophy, 95(4)</i>.
 - Pierrick Bourrat, Qiaoying Lu, Eva Jablonka (2017). <a href="https://doi.org/10.1002/bies.201700067">Why the missing heritability might not be in the DNA</a>. <i>BioEssays, 39(7), n/a-n/a</i>. doi:10.1002/bies.201700067
 
@@ -130,7 +130,7 @@ title: "Pierrick Bourrat"
 ### 2011
 
 - Quentin D. Atkinson, Pierrick Bourrat (2011). <a href="https://doi.org/10/fp25vx">Beliefs about God, the afterlife and morality support the role of supernatural policing in human cooperation</a>. <i>Evolution and Human Behavior, 32(1), 41–49</i>. doi:10/fp25vx
-- Hugo Viciana, Pierrick Bourrat (2011). <a href="https://doi.org/10/b94rpb">Is God an adaptation? Essay Review on &lt;i&gt;The Evolution of God&lt;/i&gt;, by Robert Wright</a>. <i>Philosophia, 39(2), 397-408</i>. doi:10/b94rpb
+- Hugo Viciana, Pierrick Bourrat (2011). <a href="https://doi.org/10/b94rpb">Is God an adaptation? Essay Review on <i>The Evolution of God</i>, by Robert Wright</a>. <i>Philosophia, 39(2), 397-408</i>. doi:10/b94rpb
 - Pierrick Bourrat (2011). L’évolution de la religion d’un point de vue darwinien : synthèse des différentes théories. <i>Les mondes darwiniens, 1091-1121</i>.
 - Pierrick Bourrat, Quentin D. Atkinson, Robin IM Dunbar (2011). <a href="https://doi.org/10/b4dss9">Supernatural punishment and individual social compliance across cultures</a>. <i>Religion, Brain &amp; Behavior, 1(2), 119–134</i>. doi:10/b4dss9
 - Pierrick Bourrat, Nicolas Baumard, Ryan McKay (2011). <a href="http://europepmc.org/abstract/med/22947966">Surveillance cues enhance moral condemnation.</a>. <i>Evolutionary psychology: an international journal of evolutionary approaches to psychology and behavior, 9(2), 193–199</i>.

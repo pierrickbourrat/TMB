@@ -20,7 +20,7 @@ title: "Carl Brusse"
 ### 2022
 
 - Joshua R. Christie, Carl Brusse, Pierrick Bourrat, Peter Takacs, Paul E. Griffiths (2022). <a href="https://doi.org/10.1080/24740500.2024.2370630">Are Biological Traits Explained by Their ‘Selected Effect’ Functions?</a>. <i>Australasian Philosophical Review, 6(4), 335-359</i>. doi:10.1080/24740500.2024.2370630
-- Carl Brusse, Toby Handfield, Kevin  J. S. Zollman (2022). <a href="https://doi.org/10.1007/s11229-022-03742-7">Explaining costly religious practices: credibility enhancing displays and signaling theories</a>. <i>Synthese, 200(3), 249</i>. doi:10.1007/s11229-022-03742-7
+- Carl Brusse, Toby Handfield, Kevin J. S. Zollman (2022). <a href="https://doi.org/10.1007/s11229-022-03742-7">Explaining costly religious practices: credibility enhancing displays and signaling theories</a>. <i>Synthese, 200(3), 249</i>. doi:10.1007/s11229-022-03742-7
 - Carl Brusse (2022). <a href="https://doi.org/10.1007/s11016-022-00764-2">From the inside looking out</a>. <i>Metascience</i>. doi:10.1007/s11016-022-00764-2
 - Joshua R. Christie, Carl Brusse, Pierrick Bourrat, Peter Takacs, Paul E. Griffiths (2022). <a href="https://doi.org/10.1080/24740500.2024.2370629">Let&#x27;s Get to Work: A Response to Our Commentators</a>. <i>Australasian Philosophical Review, 6(4), 429-439</i>. doi:10.1080/24740500.2024.2370629
 

@@ -22,7 +22,7 @@ title: "Kate Lynch"
 
 ### 2022
 
-- Darrell Kemp, Kate Lynch, Samantha St Jean, Darrell Kemp, Kate Lynch, Samantha St Jean (2022). <a href="https://www.publish.csiro.au/MF/justaccepted/MF21129">Variation in boldness behaviour across individuals, sexes, and strains of the guppy (&lt;i&gt;Poecilia reticulata&lt;/i&gt;)</a>. <i>Marine and Freshwater Research</i>.
+- Darrell Kemp, Kate Lynch, Samantha St Jean, Darrell Kemp, Kate Lynch, Samantha St Jean (2022). <a href="https://www.publish.csiro.au/MF/justaccepted/MF21129">Variation in boldness behaviour across individuals, sexes, and strains of the guppy (<i>Poecilia reticulata</i>)</a>. <i>Marine and Freshwater Research</i>.
 
 ### 2021
 
@@ -49,7 +49,7 @@ title: "Kate Lynch"
 ### 2018
 
 - Kate E. Lynch, James S. Morandini, Ilan Dar-Nimrod, Paul E. Griffiths (2018). <a href="https://doi.org/10/gd2zfn">Causal Reasoning About Human Behavior Genetics: Synthesis and Future Directions</a>. <i>Behavior Genetics, 1-14</i>. doi:10/gd2zfn
-- Ilan Dar-Nimrod, Georgia MacNevin, Alexandra Godwin, Kate Lynch, Tali Magory Cohen, Asha Ganesan, James Morandini (2018). <a href="https://doi.org/10.1159/000496381">Genetic Knowledge within a National Australian Sample: Comparisons with Other Diverse Populations</a>. <i>Public Health Genomics, 21(3-4), 133-143</i>. doi:10.1159/000496381
+- Ilan Dar-Nimrod, Georgia MacNevin, Alexandra Godwin, Kate Lynch, Tali Magory Cohen, Asha Ganesan, James Morandini (2018). <a href="https://doi.org/10.1159/000496381">Genetic Knowledge within a National Australian Sample: Comparisons with Other Diverse Populations</a>. <i>Public Health Genomics, 21(3-4), 133-143</i>. doi:10.1159/000496381
 
 ### 2017
 
@@ -66,6 +66,6 @@ title: "Kate Lynch"
 
 ### Undated
 
-- Andrew Stuart Lane, Kate E. Lynch, Mark Arnold, Ilan Dar-Nimrod, James S. Morandini, Stefan A Gawronski, Paul  E Griffiths (n.d.). The undue influence of genetic information on medical students’ treatment decisions. <i>BMC Medical Education</i>.
+- Andrew Stuart Lane, Kate E. Lynch, Mark Arnold, Ilan Dar-Nimrod, James S. Morandini, Stefan A Gawronski, Paul E Griffiths (n.d.). The undue influence of genetic information on medical students’ treatment decisions. <i>BMC Medical Education</i>.
 
 <!-- TMB-PUBS-END -->

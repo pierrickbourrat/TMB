@@ -20,7 +20,7 @@ title: "Karola Stotz"
 
 ### 2017
 
-- Karola Stotz, Paul  E Griffiths, Sara Imari Walker, Paul Davies, George Ellis (2017). Biological Information, causality and specificity – an intimate relationship. <i>From Matter to Life: Information and Causality, 366-390</i>.
+- Karola Stotz, Paul E Griffiths, Sara Imari Walker, Paul Davies, George Ellis (2017). Biological Information, causality and specificity – an intimate relationship. <i>From Matter to Life: Information and Causality, 366-390</i>.
 - Arnaud Pocheville, Paul E. Griffiths, Karola Stotz, Hannes Leitgeb, Ilkka Niiniluoto,, Elliott Sober, Seppälä, Päivi (2017). <a href="https://arnaud.pocheville.science/publication/pocheville_comparing_2017/">Comparing causes – an information-theoretic approach to specificity, proportionality and stability</a>. <i>College Publications, 260-275</i>.
 - Karola Stotz, Paul E. Griffiths (2017). Genetic, epigenetic and exogenetic information. <i>Routledge Handbook of Evolution and Philosophy</i>.
 - Karola Stotz (2017). <a href="https://doi.org/10/gd2zfq">Why developmental niche construction is not selective niche construction: and why it matters</a>. <i>Interface Focus, 7(5), 2-10</i>. doi:10/gd2zfq
@@ -37,12 +37,12 @@ title: "Karola Stotz"
 
 ### 2014
 
-- Michael, Crowley,Stephen, Eigenbrode, Sanford D., Wulfhorst, J.D O’Rourke, Paul  E Griffiths, Karola Stotz (2014). <a href="https://doi.org/10.4135/9781483352947">Conceptual Barriers to Interdisciplinary Communication: When does ambiguity matter?</a>. <i>Enhancing Communication &amp; Collaboration in Interdisciplinary Research</i>.
+- Michael, Crowley,Stephen, Eigenbrode, Sanford D., Wulfhorst, J.D O’Rourke, Paul E Griffiths, Karola Stotz (2014). <a href="https://doi.org/10.4135/9781483352947">Conceptual Barriers to Interdisciplinary Communication: When does ambiguity matter?</a>. <i>Enhancing Communication &amp; Collaboration in Interdisciplinary Research</i>.
 - Karola Stotz (2014). <a href="https://doi.org/10.3389/fpsyg.2014.00908">Extended evolutionary psychology: the importance of transgenerational developmental plasticity</a>. <i>Frontiers in Psychology, 5</i>. doi:10.3389/fpsyg.2014.00908
 
 ### 2013
 
-- Paul  E Griffiths, Karola Stotz (2013). Genetics and Philosophy: An introduction. <i>Cambridge University Press</i>.
+- Paul E Griffiths, Karola Stotz (2013). Genetics and Philosophy: An introduction. <i>Cambridge University Press</i>.
 
 ### 2012
 
@@ -66,8 +66,8 @@ title: "Karola Stotz"
 
 ### 2008
 
-- Karola Stotz, Paul  E Griffiths (2008). <a href="https://doi.org/10/dmnm8t">Biohumanities: Rethinking the relationship between biosciences, philosophy and history of science, and society</a>. <i>Quarterly Review of Biology, 83(1), 37-45</i>. doi:10/dmnm8t
-- Paul  E Griffiths, Karola Stotz (2008). <a href="https://doi.org/10/ff3k2r">Experimental Philosophy of Science</a>. <i>Philosophy Compass, 3(3), 507-521</i>. doi:10/ff3k2r
+- Karola Stotz, Paul E Griffiths (2008). <a href="https://doi.org/10/dmnm8t">Biohumanities: Rethinking the relationship between biosciences, philosophy and history of science, and society</a>. <i>Quarterly Review of Biology, 83(1), 37-45</i>. doi:10/dmnm8t
+- Paul E Griffiths, Karola Stotz (2008). <a href="https://doi.org/10/ff3k2r">Experimental Philosophy of Science</a>. <i>Philosophy Compass, 3(3), 507-521</i>. doi:10/ff3k2r
 - Alan C. Love, Ingo Brigandt, Karola Stotz, Daniel Schweitzer, Alexander Rosenberg (2008). More worry and less love? Review symposium on Darwinian Reductionism: Or, How to Stop Worrying and Love Molecular Biology by Alexander Rosenberg. <i>Metascience, 17(1), 1-26</i>.
 - Karola Stotz, Colin Allen (2008). Reconciling Nature and Nurture in the Study of Behavior.
 - Karola Stotz (2008). Review of Michael Lynch “The Origin of Genome Architecture&#x27;. <i>History and Philosophy of the Life Sciences, 30(3-4), 484-486</i>.
@@ -75,15 +75,15 @@ title: "Karola Stotz"
 
 ### 2007
 
-- Paul  E Griffiths, Karola Stotz, Adam Bostanci (2007). 101 Things To Do With Your Genome. <i>Genomics Network: The Newsletter of the ESRC Genomics Network, 6, 10-11</i>.
-- Michael Ruse, David Hull, Paul  E Griffiths, Karola Stotz (2007). Gene. <i>Cambridge Companion to Philosophy of Biology, 85-102</i>.
+- Paul E Griffiths, Karola Stotz, Adam Bostanci (2007). 101 Things To Do With Your Genome. <i>Genomics Network: The Newsletter of the ESRC Genomics Network, 6, 10-11</i>.
+- Michael Ruse, David Hull, Paul E Griffiths, Karola Stotz (2007). Gene. <i>Cambridge Companion to Philosophy of Biology, 85-102</i>.
 
 ### 2006
 
 - Karola Stotz (2006). 2001 and All That: A Tale of a Third Science.
-- Paul  E Griffiths, Karola Stotz (2006). <a href="https://doi.org/10/ch9swq">Genes in the Postgenomic Era</a>. <i>Theoretical Medicine and Bioethics, 27(6), 499-521</i>. doi:10/ch9swq
+- Paul E Griffiths, Karola Stotz (2006). <a href="https://doi.org/10/ch9swq">Genes in the Postgenomic Era</a>. <i>Theoretical Medicine and Bioethics, 27(6), 499-521</i>. doi:10/ch9swq
 - Karola Stotz (2006). Molecular epigenesis: Distributed specificity as a break in the central dogma. <i>History and Philosophy of the Life Sciences, 28(4), 527-544.</i>.
-- Karola Stotz, Adam Bostanci, Paul  E Griffiths (2006). Tracking the Shift to &#x27;Postgenomics&#x27;. <i>Community Genetics, 9(3), 190-196</i>.
+- Karola Stotz, Adam Bostanci, Paul E Griffiths (2006). Tracking the Shift to &#x27;Postgenomics&#x27;. <i>Community Genetics, 9(3), 190-196</i>.
 - Karola Stotz (2006). <a href="https://doi.org/10/dctfqr">With genes like that who needs an environment: Postgenomics argument for the &#x27;ontogeny of information&#x27;</a>. <i>Philosophy of Science, 73(5), 905-917</i>. doi:10/dctfqr
 
 ### 2005
@@ -93,8 +93,8 @@ title: "Karola Stotz"
 
 ### 2004
 
-- Paul  E Griffiths, Karola Stotz (2004). Do Genes Exist?. <i>Genomics Network: The Newsletter of the ESRC Genomics Network, 1(1), 6-7</i>.
-- Karola Stotz, Paul  E Griffiths (2004). <a href="https://doi.org/10/djxnks">Genes: Philosophical analyses put to the test</a>. <i>History and Philosophy of the Life Sciences, 26(1), 5-28</i>. doi:10/djxnks
+- Paul E Griffiths, Karola Stotz (2004). Do Genes Exist?. <i>Genomics Network: The Newsletter of the ESRC Genomics Network, 1(1), 6-7</i>.
+- Karola Stotz, Paul E Griffiths (2004). <a href="https://doi.org/10/djxnks">Genes: Philosophical analyses put to the test</a>. <i>History and Philosophy of the Life Sciences, 26(1), 5-28</i>. doi:10/djxnks
 - Karola Stotz, Paul E Griffiths, Rob Knight (2004). <a href="https://doi.org/10.1016/j.shpsc.2004.09.005">How scientists conceptualise genes: An empirical study</a>. <i>Studies in History &amp; Philosophy of Biological and Biomedical Sciences, 35(4), 647-673</i>. doi:10.1016/j.shpsc.2004.09.005
 - Karola Stotz (2004). <a href="http://www.jstor.org/stable/23333377">Introduction</a>. <i>History and Philosophy of the Life Sciences, 26(1), 3-3</i>.
 - Karola Stotz (2004). Review of Genes by Graham Gordon. <i>Isis</i>.
