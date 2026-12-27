@@ -147,3 +147,5 @@ title: "Research"
 </div>
 </div>
 </article>
+
+<p>See <a href="../publications/">Publications</a> for publication lists for Pierrick Bourrat and Paul Griffiths.</p>

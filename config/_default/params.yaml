@@ -116,7 +116,7 @@ hugoblox:
   # ────────────────────────────────────────────────────────────────────────────
   copyright:
     # Copyright notice - supports {year}, {name}, {license} placeholders
-    notice: "© {year} Pierrick Bourrat."
+    notice: "© {year} Theory and Method in Biosciences."
     license:
       type: "" # cc | custom
       allow_derivatives: false
