@@ -38,7 +38,7 @@ education: [{course: "PhD, 1989", institution: "Australian National University"}
 
 <h3 style="font-size:1.25rem;margin-top:1.5rem">2023</h3>
 
--  (2023). Artificial wombs and animal sex — philosophers weigh in on brave new futures.
+- Paul E Griffiths, Luara Ferracioli, Natasha Mitchell (2023). Artificial wombs and animal sex — philosophers weigh in on brave new futures. <i>Big Ideas</i>.
 - Joshua R Christie, Zachary Wilkinson, Stefan A Gawronski, Paul E Griffiths (2023). Concepts of function in biology and biomedicine. <i>Advances in Experimental Philosophy of Medicine, 31-50</i>.
 - Paul E Griffiths, Pierrick Bourrat (2023). <a href="https://doi.org/10.1093/emph/eoad023">Integrating evolutionary, developmental and physiological mismatch</a>. <i>Evolution, Medicine, and Public Health, 11(1), 277–286</i>. doi:10.1093/emph/eoad023
 

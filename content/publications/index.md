@@ -6,7 +6,12 @@ title: "Publications"
      member collections, last 5 years. Do not edit by hand;
      sync: ~/workspace/sapolsn-tmb/sync_tmb_publications.py -->
 
-Publications by group members, 2022–2026.
+Forthcoming and 2022–2026 publications by group members.
+
+<h3 style="font-size:1.25rem;margin-top:1.5rem">Forthcoming</h3>
+
+- Riin Kõiv, Pierrick Bourrat (forthcoming). Is evidence regarding population level genetic causation also evidence regarding individual-level genetic causation?. <i>Studies in History and Philosophy of Science</i>.
+- Pierrick Bourrat (forthcoming). Some Personal Reflexions on Lloyd&#x27;s Contributions in the Units of Selection Debate. <i>Essays in Honor of Elisabeth Lloyd</i>.
 
 <h3 style="font-size:1.25rem;margin-top:1.5rem">2026</h3>
 
@@ -43,7 +48,7 @@ Publications by group members, 2022–2026.
 <h3 style="font-size:1.25rem;margin-top:1.5rem">2023</h3>
 
 - Pierrick Bourrat (2023). <a href="https://doi.org/10.1007/s10539-023-09917-x">A coarse-graining account of individuality: how the emergence of individuals represents a summary of lower-level evolutionary processes</a>. <i>Biology &amp; Philosophy, 38(4), 33</i>. doi:10.1007/s10539-023-09917-x
--  (2023). Artificial wombs and animal sex — philosophers weigh in on brave new futures.
+- Paul E Griffiths, Luara Ferracioli, Natasha Mitchell (2023). Artificial wombs and animal sex — philosophers weigh in on brave new futures. <i>Big Ideas</i>.
 - Armin Alimardani, Allan McCay, Christopher Lean (2023). Big Data, Behavioral Genetics and Risk of Future Offending. <i>Law, Technology and Humans</i>.
 - Joshua R Christie, Zachary Wilkinson, Stefan A Gawronski, Paul E Griffiths (2023). Concepts of function in biology and biomedicine. <i>Advances in Experimental Philosophy of Medicine, 31-50</i>.
 - Paul E Griffiths, Pierrick Bourrat (2023). <a href="https://doi.org/10.1093/emph/eoad023">Integrating evolutionary, developmental and physiological mismatch</a>. <i>Evolution, Medicine, and Public Health, 11(1), 277–286</i>. doi:10.1093/emph/eoad023
