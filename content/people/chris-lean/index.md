@@ -12,3 +12,14 @@ title: "Chris Lean"
 <h3>Education</h3>
 <ul><li>PhD in Philosophy, 2019 — Australian National University</li><li>MA in Philosophy, 2012 — University of Utah</li><li>BSc, First Class Honours, 2009 — University of Sydney</li></ul>
 <p><a href="mailto:Christopher.lean@mq.edu.au">Email</a> · <a href="https://scholar.google.com.au/citations?user=nTWQTMYAAAAJ&hl=en">Google Scholar</a> · <a href="https://christopherhlean.weebly.com/">Website</a></p>
+
+<!-- TMB-PUBS-START -->
+
+## Publications
+
+### 2023
+
+- Armin Alimardani, Allan McCay, Christopher Lean (2023). Big Data, Behavioral Genetics and Risk of Future Offending. <i>Law, Technology and Humans</i>.
+- Christopher Lean, Christopher Jones (2023). The Evolution of Multispecies Populations: A Multilevel Perspective. <i>Biology and Philosophy, 38(40)</i>.
+
+<!-- TMB-PUBS-END -->

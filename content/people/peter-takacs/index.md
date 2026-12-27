@@ -10,3 +10,20 @@ title: "Peter Takacs"
 <h3>Education</h3>
 <ul><li>PhD in Philosophy — Florida State University</li><li>MS in Biology — Florida State University</li><li>MA in History & Philosophy of Science — Florida State University</li><li>BA in Philosophy — University of West Florida</li></ul>
 <p><a href="mailto:peter.takacs@mq.edu.au">Email</a></p>
+
+<!-- TMB-PUBS-START -->
+
+## Publications
+
+### 2022
+
+- Joshua R. Christie, Carl Brusse, Pierrick Bourrat, Peter Takacs, Paul E. Griffiths (2022). <a href="https://doi.org/10.1080/24740500.2024.2370630">Are Biological Traits Explained by Their ‘Selected Effect’ Functions?</a>. <i>Australasian Philosophical Review, 6(4), 335-359</i>. doi:10.1080/24740500.2024.2370630
+- Joshua R. Christie, Carl Brusse, Pierrick Bourrat, Peter Takacs, Paul E. Griffiths (2022). <a href="https://doi.org/10.1080/24740500.2024.2370629">Let&#x27;s Get to Work: A Response to Our Commentators</a>. <i>Australasian Philosophical Review, 6(4), 429-439</i>. doi:10.1080/24740500.2024.2370629
+- Peter Takacs, Pierrick Bourrat (2022). <a href="https://doi.org/10.1007/s10539-022-09843-4">The arithmetic mean of what? A Cautionary Tale about the Use of the Geometric Mean as a Measure of Fitness</a>. <i>Biology &amp; Philosophy, 37(2), 12</i>. doi:10.1007/s10539-022-09843-4
+
+### 2021
+
+- Peter Takacs, Pierrick Bourrat (2021). <a href="https://doi.org/10.1007/s13194-021-00430-0">Fitness: static or dynamic?</a>. <i>European Journal for Philosophy of Science, 11(4), 112</i>. doi:10.1007/s13194-021-00430-0
+- Guilhem Doulcier, Peter Takacs, Pierrick Bourrat (2021). <a href="https://doi.org/10.1002/bies.202000157">Taming fitness: Organism-environment interdependencies preclude long-term fitness forecasting</a>. <i>BioEssays, 43(1), 2000157</i>. doi:10.1002/bies.202000157
+
+<!-- TMB-PUBS-END -->
