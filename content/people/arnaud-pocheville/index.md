@@ -16,8 +16,8 @@ title: "Arnaud Pocheville"
 
 ### 2017
 
-- Arnaud Pocheville, Paul E. Griffiths, Karola Stotz, Hannes Leitgeb, Ilkka Niiniluoto,, Elliott Sober, Seppälä, Päivi (2017). <a href="https://arnaud.pocheville.science/publication/pocheville_comparing_2017/">Comparing causes – an information-theoretic approach to specificity, proportionality and stability</a>. <i>College Publications, 260-275</i>.
-- Arnaud Pocheville, Étienne Danchin, Denis M. Walsh, Philippe Huneman (2017). <a href="https://arnaud.pocheville.science/publication/pocheville_genetic_2017/">Genetic assimilation and the paradox of blind variation</a>. <i>Challenging the Modern Synthesis</i>.
+- Arnaud Pocheville, Paul E. Griffiths, Karola Stotz, Hannes Leitgeb, Ilkka Niiniluoto,, Elliott Sober, Seppälä, Päivi (2017). Comparing causes – an information-theoretic approach to specificity, proportionality and stability. <i>College Publications, 260-275</i>.
+- Arnaud Pocheville, Étienne Danchin, Denis M. Walsh, Philippe Huneman (2017). Genetic assimilation and the paradox of blind variation. <i>Challenging the Modern Synthesis</i>.
 
 ### 2016
 
@@ -27,6 +27,6 @@ title: "Arnaud Pocheville"
 
 - Paul E. Griffiths, Arnaud Pocheville, Brett Calcott, Karola Stotz, Hyunju Kim, Rob Knight (2015). <a href="https://doi.org/10/gd2zfh">Measuring Causal Specificity</a>. <i>Philosophy of Science, 82(4), 529-555</i>. doi:10/gd2zfh
 - Arnaud Pocheville, Etienne Danchin (2015). <a href="https://doi.org/10/gd2zf8">Physiology and evolution at the crossroads of plasticity and inheritance</a>. <i>J Physiol, 593, 2243–2243</i>. doi:10/gd2zf8
-- Arnaud Pocheville (2015). <a href="http://link.springer.com/chapter/10.1007/978-94-017-9014-7_26">The Ecological Niche: History and Recent Controversies</a>. <i>Handbook of Evolutionary Thinking in the Sciences, 547–586</i>.
+- Arnaud Pocheville (2015). The Ecological Niche: History and Recent Controversies. <i>Handbook of Evolutionary Thinking in the Sciences, 547–586</i>.
 
 <!-- TMB-PUBS-END -->

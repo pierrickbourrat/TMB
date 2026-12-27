@@ -22,7 +22,7 @@ title: "Kate Lynch"
 
 ### 2022
 
-- Darrell Kemp, Kate Lynch, Samantha St Jean, Darrell Kemp, Kate Lynch, Samantha St Jean (2022). <a href="https://www.publish.csiro.au/MF/justaccepted/MF21129">Variation in boldness behaviour across individuals, sexes, and strains of the guppy (<i>Poecilia reticulata</i>)</a>. <i>Marine and Freshwater Research</i>.
+- Darrell Kemp, Kate Lynch, Samantha St Jean, Darrell Kemp, Kate Lynch, Samantha St Jean (2022). Variation in boldness behaviour across individuals, sexes, and strains of the guppy (*Poecilia reticulata*). <i>Marine and Freshwater Research</i>.
 
 ### 2021
 
@@ -31,10 +31,10 @@ title: "Kate Lynch"
 
 ### 2020
 
-- Kate Lynch, Daniel Blumstein (2020). <a href="https://animalstudiesrepository.org/animsent/vol4/iss27/24">Conflicts and triage</a>. <i>Animal Sentience, 4(27)</i>.
+- Kate Lynch, Daniel Blumstein (2020). Conflicts and triage. <i>Animal Sentience, 4(27)</i>.
 - Kate E. Lynch, Daniel T. Blumstein (2020). <a href="https://doi.org/10.1016/j.tree.2020.07.011">Effective Conservation</a>. <i>Trends in Ecology &amp; Evolution</i>. doi:10.1016/j.tree.2020.07.011
 - Kate E. Lynch, Daniel T. Blumstein (2020). <a href="https://doi.org/10.1126/science.abe2505">Hidden ethical costs of conservation</a>. <i>Science, 370(6513), 179-180</i>. doi:10.1126/science.abe2505
-- Daniel Blumstein, Kate Lynch (2020). <a href="https://animalstudiesrepository.org/animsent/vol5/iss28/8">Innovative, yes: But is it rewilding?</a>. <i>Animal Sentience, 5(28)</i>.
+- Daniel Blumstein, Kate Lynch (2020). Innovative, yes: But is it rewilding?. <i>Animal Sentience, 5(28)</i>.
 - Kate E. Lynch, Emily C. Parke, Maureen A. O’Malley (2020). <a href="https://doi.org/10.1007/s10539-020-9742-7">Microbiome causality: further reflections (a response to our commentators)</a>. <i>Biology &amp; Philosophy, 35(2), 29</i>. doi:10.1007/s10539-020-9742-7
 
 ### 2019

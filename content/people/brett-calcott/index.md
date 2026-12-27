@@ -9,17 +9,17 @@ title: "Brett Calcott"
 
 ## Publications
 
+### 2020
+
+- Brett Calcott, Arnaud Pocheville, Paul Griffiths (2020). <a href="https://doi.org/10.1093/bjps/axx022">Signals That Make a Difference</a>. <i>The British Journal for the Philosophy of Science, 71(1), 233-258</i>. doi:10.1093/bjps/axx022
+
 ### 2019
 
 - Brett Calcott (2019). <a href="https://doi.org/10.1007/s10539-019-9700-4">Further Clarification on Permissive and Instructive Causes</a>. <i>Biology and Philosophy, 34(5), 1–11</i>. doi:10.1007/s10539-019-9700-4
 
-### 2018
-
-- Brett Calcott, Paul E. Griffiths, Arnaud Pocheville (2018). <a href="https://doi.org/10.1093/bjps/axx022">Signals that make a Difference</a>. <i>The British Journal for the Philosophy of Science</i>. doi:10.1093/bjps/axx022
-
 ### 2017
 
-- Brett Calcott (2017). <a href="https://link.springer.com/article/10.1007/s10539-017-9568-0">Causal Specificity and the Instructive-Permissive Distinction</a>. <i>Biology and Philosophy, 32(4), 481-505</i>.
+- Brett Calcott (2017). Causal Specificity and the Instructive-Permissive Distinction. <i>Biology and Philosophy, 32(4), 481-505</i>.
 
 ### 2016
 
@@ -51,7 +51,7 @@ title: "Brett Calcott"
 
 - Brett Calcott, Kim Sterelny (2011). A Big Picture of Big Pictures of Life’s History. <i>The Major Transitions in Evolution Revisited</i>.
 - Brett Calcott, Kim Sterelny, Brett Calcott (2011). Alternative Patterns of Explanation for Major Transitions. <i>The Major Transitions in Evolution Revisited</i>.
-- Brett Calcott, Kim Sterelny (2011). <a href="http://philpapers.org/rec/CALIAD-3">Introduction: A dynamic view of evolution</a>.
+- Brett Calcott, Kim Sterelny (2011). Introduction: A dynamic view of evolution.
 - John Matthewson, Brett Calcott (2011). <a href="https://doi.org/10/ftgpmk">Mechanistic models of population-level phenomena</a>. <i>Biology and Philosophy, 26(5), 737-756</i>. doi:10/ftgpmk
 
 ### 2009

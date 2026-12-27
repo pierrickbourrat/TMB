@@ -32,8 +32,8 @@ title: "Paul Griffiths"
 
 ### 2023
 
--  (2023). <a href="https://www.abc.net.au/listen/programs/bigideas/paul-griffiths-luara-ferracioli-artificial-wombs-sex-biology/102801820">Artificial wombs and animal sex — philosophers weigh in on brave new futures</a>.
-- Joshua R Christie, Zachary Wilkinson, Stefan A Gawronski, Paul E Griffiths (2023). <a href="https://www.bloomsburycollections.com/monograph-detail?docid=b-9781350281554&amp;pdfid=9781350281554.ch-002.pdf&amp;tocid=b-9781350281554-chapter2">Concepts of function in biology and biomedicine</a>. <i>Advances in Experimental Philosophy of Medicine, 31-50</i>.
+-  (2023). Artificial wombs and animal sex — philosophers weigh in on brave new futures.
+- Joshua R Christie, Zachary Wilkinson, Stefan A Gawronski, Paul E Griffiths (2023). Concepts of function in biology and biomedicine. <i>Advances in Experimental Philosophy of Medicine, 31-50</i>.
 - Paul E Griffiths, Pierrick Bourrat (2023). <a href="https://doi.org/10.1093/emph/eoad023">Integrating evolutionary, developmental and physiological mismatch</a>. <i>Evolution, Medicine, and Public Health, 11(1), 277–286</i>. doi:10.1093/emph/eoad023
 
 ### 2022
@@ -43,13 +43,13 @@ title: "Paul Griffiths"
 
 ### 2021
 
-- Paul E Griffiths (2021). <a href="https://philpapers.org/rec/GRIWAB-2">What are biological sexes?</a>.
+- Paul E Griffiths (2021). What are biological sexes?.
 
 ### 2020
 
 - Paul E. Griffiths, John Matthewson (2020). <a href="https://doi.org/10.1007/s13752-020-00350-x">Diseases are Not Adaptations and Neither are Their Causes</a>. <i>Biological Theory, 15(3), 136-142</i>. doi:10.1007/s13752-020-00350-x
 - Brett Calcott, Arnaud Pocheville, Paul Griffiths (2020). <a href="https://doi.org/10.1093/bjps/axx022">Signals That Make a Difference</a>. <i>The British Journal for the Philosophy of Science, 71(1), 233-258</i>. doi:10.1093/bjps/axx022
-- Paul E Griffiths (2020). <a href="https://aeon.co/essays/the-existence-of-biological-sex-is-no-constraint-on-human-diversity">The existence of biological sex is no constraint on human diversity</a>. <i>Aeon Essays</i>.
+- Paul E Griffiths (2020). The existence of biological sex is no constraint on human diversity. <i>Aeon Essays</i>.
 
 ### 2019
 
@@ -70,8 +70,8 @@ title: "Paul Griffiths"
 
 - John Matthewson, Paul E. Griffiths (2017). <a href="https://doi.org/10/gbtpb2">Biological Criteria of Disease: Four Ways of Going Wrong</a>. <i>The Journal of Medicine and Philosophy: A Forum for Bioethics and Philosophy of Medicine, 42(4), 447-466</i>. doi:10/gbtpb2
 - Karola Stotz, Paul E Griffiths, Sara Imari Walker, Paul Davies, George Ellis (2017). Biological Information, causality and specificity – an intimate relationship. <i>From Matter to Life: Information and Causality, 366-390</i>.
-- Paul E Griffiths (2017). <a href="http://search.informit.com.au/documentSummary;dn=075903482941369;res=IELHSS">Communicating genomic complexity</a>. <i>Journal and Proceedings of the Royal Society of New South Wales, 150(463/464), 93-103</i>.
-- Arnaud Pocheville, Paul E. Griffiths, Karola Stotz, Hannes Leitgeb, Ilkka Niiniluoto,, Elliott Sober, Seppälä, Päivi (2017). <a href="https://arnaud.pocheville.science/publication/pocheville_comparing_2017/">Comparing causes – an information-theoretic approach to specificity, proportionality and stability</a>. <i>College Publications, 260-275</i>.
+- Paul E Griffiths (2017). Communicating genomic complexity. <i>Journal and Proceedings of the Royal Society of New South Wales, 150(463/464), 93-103</i>.
+- Arnaud Pocheville, Paul E. Griffiths, Karola Stotz, Hannes Leitgeb, Ilkka Niiniluoto,, Elliott Sober, Seppälä, Päivi (2017). Comparing causes – an information-theoretic approach to specificity, proportionality and stability. <i>College Publications, 260-275</i>.
 - Karola Stotz, Paul E. Griffiths (2017). Genetic, epigenetic and exogenetic information. <i>Routledge Handbook of Evolution and Philosophy</i>.
 - Paul E. Griffiths (2017). <a href="https://doi.org/10/gd2zfk">Genetic, epigenetic and exogenetic information in development and evolution</a>. <i>Interface Focus, 7(5)</i>. doi:10/gd2zfk
 - Paul E. Griffiths (2017). <a href="https://doi.org/10/gd2zfm">Mechanisms can be complex: Talia Morag: Emotion, Imagination, and the Limits of Reason. Abingdon, Oxon &amp; New York: Routledge, 2016, 288 pp, £88.00 HB</a>. <i>Metascience, 26(3), 387-391</i>. doi:10/gd2zfm
@@ -87,20 +87,20 @@ title: "Paul Griffiths"
 - P. E. Griffiths, C. West (2015). <a href="https://doi.org/10.1016/j.puhe.2015.08.007">A balanced intervention ladder: promoting autonomy through public health action</a>. <i>Public Health, 129(8), 1092-1098</i>. doi:10.1016/j.puhe.2015.08.007
 - Paul E Griffiths, Gabriele Bammer (2015). Conceptual change and conceptual diversity contribute to progress in science. <i>Change! Combining Analytic Approaches with Street Wisdom, 163-176</i>.
 - Philip Sloan, Paul E Griffiths, John S Wilkins, Gerald McKenny, Kathleen Eggelson (2015). Crossing the Milvian Bridge: When Do Evolutionary Explanations of Belief Debunk Belief?. <i>Darwin in the 21st Century: Nature, Humanity, and God, 201-231</i>.
+- John Wiley &amp; Sons Ltd, Paul E Griffiths, Adam Hochman (2015). Developmental Systems Theory. <i>John Wiley &amp; Sons, Ltd, 1-7</i>.
 - Karola Stotz, Paul Griffiths (2015). <a href="https://doi.org/10/gd2zfz">Dissecting Developmental Biology. Review of &#x27;Towards a Theory of Development&#x27;</a>. <i>Studies in History and Philosophy of Science Part C: Studies in History and Philosophy of Biological and Biomedical Sciences</i>. doi:10/gd2zfz
-- Paul E Griffiths, Roger S. Magnusson (2015). <a href="http://www.smh.com.au/comment/good-laws-create-freedom-not-a-nanny-state-20151012-gk7k71.html">Good laws create freedom, not a nanny state</a>. <i>Sydney Morning Herald</i>.
+- Paul E Griffiths, Roger S. Magnusson (2015). Good laws create freedom, not a nanny state. <i>Sydney Morning Herald</i>.
 - Paul E. Griffiths, Arnaud Pocheville, Brett Calcott, Karola Stotz, Hyunju Kim, Rob Knight (2015). <a href="https://doi.org/10/gd2zfh">Measuring Causal Specificity</a>. <i>Philosophy of Science, 82(4), 529-555</i>. doi:10/gd2zfh
 - Roger S. Magnusson, Paul E. Griffiths (2015). <a href="https://doi.org/10/gd2zfc">Who&#x27;s afraid of the nanny state? Introduction to a symposium</a>. <i>Public Health, 129(8), 1017-1020</i>. doi:10/gd2zfc
 
 ### 2014
 
-- Michael, Crowley,Stephen, Eigenbrode, Sanford D., Wulfhorst, J.D O’Rourke, Paul E Griffiths, Karola Stotz (2014). <a href="https://doi.org/10.4135/9781483352947">Conceptual Barriers to Interdisciplinary Communication: When does ambiguity matter?</a>. <i>Enhancing Communication &amp; Collaboration in Interdisciplinary Research</i>.
-- Paul E Griffiths (2014). <a href="http://www.abc.net.au/news/2014-04-25/griffiths-its-the-corporate-nanny-we-have-to-fear/5408950">It&#x27;s the corporate nanny we have to fear - ABC News (Australian Broadcasting Corporation)</a>.
+- Michael, Crowley,Stephen, Eigenbrode, Sanford D., Wulfhorst, J.D O’Rourke, Paul E Griffiths, Karola Stotz (2014). Conceptual Barriers to Interdisciplinary Communication: When does ambiguity matter?. <i>Enhancing Communication &amp; Collaboration in Interdisciplinary Research</i>.
+- Paul E Griffiths (2014). It&#x27;s the corporate nanny we have to fear - ABC News (Australian Broadcasting Corporation).
 
 ### 2013
 
 - Paul E. Griffiths (2013). <a href="https://doi.org/10.1177/1754073912468299">Current Emotion Research in Philosophy</a>. <i>Emotion Review, 5(2), 215-222</i>. doi:10.1177/1754073912468299
-- Paul E Griffiths (2013). <a href="https://doi.org/10/gd2zfg">Current emotion research in philosophy</a>. <i>Emotion Review, 5(2), 1-8</i>. doi:10/gd2zfg
 - Richard M Lerner, Janette B Benson, Paul E Griffiths, James G Tabery (2013). Developmental Systems Theory: What Does it Explain, and How Does It Explain It?. <i>Embodiment and Epigenesis: Theoretical and Methodological Issues in Understanding the Role of Biology within the Relational Developmental System Part A: Philosophical, Theoretical, and Biological Dimensions, 45, 65-94</i>.
 - Paul E. Griffiths, Elena Walsh (2013). Emotion and Expression.. <i>Pergamon/Elsevier Science.</i>.
 - Greg Dawes, James Maclaurin, John Simpson Wilkins, Paul E Griffiths (2013). Evolutionary debunking arguments in three domains: Fact, value, and religion. <i>A New Science of Religion, 133-146</i>.
@@ -117,14 +117,14 @@ title: "Paul Griffiths"
 
 - Andrea Scarantino, Paul E Griffiths (2011). <a href="https://doi.org/10/bmvpm9">Don&#x27;t Give Up on Basic Emotions</a>. <i>Emotion Review, 3(4), 444-454</i>. doi:10/bmvpm9
 - Stefan Linquist, Edouard Machery, Paul E Griffiths, Karola Stotz (2011). <a href="https://doi.org/10/dg2pbg">Exploring the Folkbiological Conception of Human Nature</a>. <i>Philosophical Transactions of the Royal Society B, 366, 444-453</i>. doi:10/dg2pbg
-- Paul E Griffiths, Mark Colyvan (2011). <a href="http://www.abc.net.au/news/2011-04-08/how-science-lost-its-voice/55604">How science lost its voice - ABC News (Australian Broadcasting Corporation)</a>.
+- Paul E Griffiths, Mark Colyvan (2011). How science lost its voice - ABC News (Australian Broadcasting Corporation).
 - Snait Gissis, Eva Jablonka, Paul E Griffiths (2011). Our Plastic Nature. <i>Transformations of Lamarckism: From subtle fluids to molecular biology, 319-330</i>.
 
 ### 2010
 
 - Paul E Griffiths (2010). <a href="https://doi.org/10/fkd2rp">Emotion on Dover Beach: Feeling and value in the philosophy of Robert Solomon</a>. <i>Emotion Review, 2(1), 22-28</i>. doi:10/fkd2rp
 - Kathryn E Hood, Carolyn Tucker Halpern, Gary Greenberg, Richard M Lerner, James G Tabery, Paul E Griffiths (2010). Historical and Philosophical Perspectives on Behavioral Genetics and Developmental Science. <i>Handbook of Developmental Science, Behavior and Genetics, 41-60</i>.
-- Ron Trent, Margaret Otlowski, Mike Ralston, Leah Lonsdale, Mary-Anne Young, Graeme Suthers, Paul E Griffiths, Martin Delatycki, John Christodoulou, Kristine Barlow-Stewart (2010). <a href="http://www.nhmrc.gov.au/guidelines/publications/e99">Medical Genetic Testing: Information for health professionals</a>.
+- Ron Trent, Margaret Otlowski, Mike Ralston, Leah Lonsdale, Mary-Anne Young, Graeme Suthers, Paul E Griffiths, Martin Delatycki, John Christodoulou, Kristine Barlow-Stewart (2010). Medical Genetic Testing: Information for health professionals.
 
 ### 2009
 
@@ -137,7 +137,7 @@ title: "Paul Griffiths"
 - Mark Colyvan, Stefan Linquist, William Grey, Paul E Griffiths, Jay Odenbaugh, Hugh Possingham (2009). <a href="https://doi.org/10/gd2zfd">Philosophical Issues in Ecology: Recent Trends and Future Directions</a>. <i>Ecology and Society, 14(2)</i>. doi:10/gd2zfd
 - Paul E Griffiths (2009). Reconstructing human nature. <i>Arts: The Journal of the Sydney University Arts Association, 31, 30-57</i>.
 - Paul E Griffiths (2009). <a href="https://doi.org/10/cbf27g">Review of &#x27;Design and Destiny: Jewish and Christian Perspectives on Human Germline Modification&#x27;</a>. <i>Metascience, 18(1), 85-86</i>. doi:10/cbf27g
-- Paul E Griffiths (2009). <a href="http://plato.stanford.edu/archives/fall2009/entries/innate-acquired/">The Distinction Between Innate and Acquired Characteristics</a>. <i>Stanford Encyclopedia of Philosophy, Fall 2009 Edition</i>.
+- Paul E Griffiths (2009). The Distinction Between Innate and Acquired Characteristics. <i>Stanford Encyclopedia of Philosophy, Fall 2009 Edition</i>.
 - J.W. Brown, A. Birmingham, P.E. Griffiths, F. Jossinet, R. Kachouri-Lafond, R. Knight, B.F. Lang, N. Leontis, G. Steger, J. Stombaugh, E. Westhof (2009). <a href="https://doi.org/10.1261/rna.1601409">The RNA structure alignment ontology</a>. <i>RNA, 15, 1623</i>. doi:10.1261/rna.1601409
 - Paul E Griffiths, Edouard Machery, Stefan Linquist (2009). <a href="https://doi.org/10/d5snwr">The Vernacular Concept of Innateness</a>. <i>Mind and Language, 24(5), 605-630</i>. doi:10/d5snwr
 
@@ -145,7 +145,7 @@ title: "Paul Griffiths"
 
 - Paul E Griffiths, James G Tabery (2008). <a href="https://doi.org/10/bszrmv">Behavioral Genetics and Development</a>. <i>New Ideas in Psychology, 26(3), 332-352</i>. doi:10/bszrmv
 - Karola Stotz, Paul E Griffiths (2008). <a href="https://doi.org/10/dmnm8t">Biohumanities: Rethinking the relationship between biosciences, philosophy and history of science, and society</a>. <i>Quarterly Review of Biology, 83(1), 37-45</i>. doi:10/dmnm8t
-- Paul E Griffiths (2008). <a href="http://plato.stanford.edu/archives/fall2009/entries/biology-philosophy/">Biology, Philosophy of</a>. <i>Stanford Encyclopedia of Philosophy</i>.
+- Paul E Griffiths (2008). Biology, Philosophy of. <i>Stanford Encyclopedia of Philosophy</i>.
 - Sahotra Sarkar, Anna Plutynski, Paul E Griffiths (2008). Ethology, Sociobiology and Evolutionary Psychology. <i>Blackwell Companion to Philosophy of Biology, 393-414</i>.
 - Paul E Griffiths, Karola Stotz (2008). <a href="https://doi.org/10/ff3k2r">Experimental Philosophy of Science</a>. <i>Philosophy Compass, 3(3), 507-521</i>. doi:10/ff3k2r
 - Paul E Griffiths (2008). <a href="https://doi.org/10/fqdtg9">Generating Thoughts on Genetics, Review of Fagot-Largeault, A et al (Eds) &#x27;The Influence of Genetics on Contemporary Thinking&#x27;</a>. <i>Metascience, 17(2), 273-275</i>. doi:10/fqdtg9
@@ -204,6 +204,7 @@ title: "Paul Griffiths"
 - Paul E Griffiths (2003). Emotion, Philosophical issues about. <i>Nature Publishing Group</i>.
 - Stephen Stich, Ted Warfield, Paul E Griffiths (2003). Emotions. <i>Blackwells Guide to the Philosophy of Mind, 288-308</i>.
 - Robert C Solomon, Paul E Griffiths (2003). Extract from What Emotions Really Are. <i>What is an Emotion? Classic and Contemporary Readings, 284-290</i>.
+- Paul E. Griffiths, S. Leighton (2003). Modularity, and the Psychoevolutionary Theory of Emotion. <i>Philosophy and the Emotions: A Reader, 256-275</i>.
 - Paul E Griffiths (2003). Smile, and the whole world smiles with you: Review of Emotions Revealed by Paul Ekman. <i>New Scientist, 178(2400), 56</i>.
 
 ### 2002
@@ -214,7 +215,7 @@ title: "Paul Griffiths"
 - P. E. Griffiths (2002). Life Science. Review of &#x27;Making Sense of Life: Explaining Biological Development with Models, Metaphors and Machines&#x27;. <i>Journal of the American Medical Association, 288(24), 3170</i>.
 - P. E. Griffiths (2002). <a href="https://doi.org/10/fv9thh">Lost, One Gene Concept. Reward to Finder. Review of &#x27;The Concept of the Gene in Development and Evolution&#x27;</a>. <i>Biology and Philosophy, 17(2), 271-283</i>. doi:10/fv9thh
 - Peter K Machamer, Michael Silberstein, Paul E Griffiths (2002). Molecular and Developmental and Biology. <i>Blackwell&#x27;s Guide to the Philosophy of Science, 252-271</i>.
-- Robert Brandon, Alan Love, Paul Griffths, Frederic Bouchard (2002). <a href="http://philsci-archive.pitt.edu/855/">Session 4: Evolutionary Indeterminism</a>.
+- Robert Brandon, Alan Love, Paul Griffths, Frederic Bouchard (2002). Session 4: Evolutionary Indeterminism.
 - Paul E Griffiths (2002). <a href="https://doi.org/10/fz8qjt">What is Innateness?</a>. <i>The Monist, 85(1), 70-85</i>. doi:10/fz8qjt
 
 ### 2001
@@ -228,7 +229,7 @@ title: "Paul Griffiths"
 - Harmon H. III Holcolmb, Paul E Griffiths (2001). From adaptive heuristic to phylogenetic perspective: Some lessons from the evolutionary psychology of emotion. <i>The Evolution of Minds: Psychological and Philosophical Perspectives, 309-325</i>.
 - Paul E Griffiths (2001). <a href="https://doi.org/10/d46b8q">Genetic Information: A Metaphor in Search of a Theory</a>. <i>Philosophy of Science, 68(3), 394-412</i>. doi:10/d46b8q
 - Susan Oyama, Paul E. Griffiths, Russell D. Gray, Robert A Wilson, Susan Oyama, Paul E. Griffiths, Russell D. Gray (2001). Introduction: What is developmental systems theory?. <i>Cycle of Contingency: Developmental Systems and Evolution</i>.
-- Paul E Griffiths (2001). <a href="http://www.scikron.com/scikron.html">Looking Towards The Future Of Evolutionary Theory: An Interview With Paul E. Griffiths</a>.
+- Paul E Griffiths (2001). Looking Towards The Future Of Evolutionary Theory: An Interview With Paul E. Griffiths.
 - P. E. Griffiths (2001). <a href="https://doi.org/10/fj9pd7">Review of &#x27;Unto Others: The Evolution and Psychology of Human Altruism&#x27;</a>. <i>Mind, 111, 178-182</i>. doi:10/fj9pd7
 
 ### 2000
@@ -247,14 +248,15 @@ title: "Paul Griffiths"
 - Robert A Wilson, Paul E Griffiths (1999). Squaring the circle: Natural kinds with historical essences. <i>Species: New Interdisciplinary Essays, 208-228</i>.
 - P. E. Griffiths (1999). <a href="https://doi.org/10/fs6tmd">Survey Review. Philosophy of Biology: The Next Generation</a>. <i>Metascience, 7(1), 140-150</i>. doi:10/fs6tmd
 - Paul E Griffiths, Eva M Neumann-Held (1999). <a href="https://doi.org/10/c6tsf6">The many faces of the gene</a>. <i>BioScience, 49(8), 656-662</i>. doi:10/c6tsf6
-- Paul E Griffiths (1999). <a href="https://doi.org/10/d5q2ng">Thinking about consciousness</a>. <i>Nature, 397, 117-118</i>. doi:10/d5q2ng
+- P. E. Griffiths (1999). <a href="https://doi.org/10/d5q2ng">Thinking about Consciousness. Review of &#x27;Consciousness and Human Identity&#x27;</a>. <i>Nature, 397, 117-118</i>. doi:10/d5q2ng
 
 ### 1998
 
 - Paul E. Griffiths, M. Ruse, D. L. Hull (1998). Developmental Systems and Evolutionary Explanation. <i>Oxford Readings in Philosophy of Biology, 117-145</i>.
+- W Bechtel, G Graham, Paul E Griffiths (1998). Emotions. <i>A Companion to Cognitive Science, 197-203</i>.
 - Paul E. Griffiths, Colin Allen, Marc Bekoff, G. V. Lauder (1998). Functional Analysis and Proper Functions. <i>Nature&#x27;s Purposes: Analyses of Function and Design in Biology, 435-452</i>.
 - P. E. Griffiths (1998). Review of &#x27;Valuing Emotion&#x27;. <i>Philosophical Psychology, 11(1), 97-99</i>.
-- R.D Knight, P.E Griffiths (1998). <a href="http://www.usyd.edu.au/hps/aahpsss/preprints.html">Selfish Genes: The Eunuchs of Selection</a>.
+- R.D Knight, P.E Griffiths (1998). Selfish Genes: The Eunuchs of Selection.
 - P. E. Griffiths (1998). Sokalled Science. Review of &#x27;Intellectual Impostures&#x27;. <i>The Australian, 17-18</i>.
 - Paul E Griffiths, Rob D Knight (1998). <a href="https://doi.org/10/bk8f7p">What is the Developmentalist Challenge?</a>. <i>Philosophy of Science, 65(2), 253-258</i>. doi:10/bk8f7p
 
@@ -308,5 +310,9 @@ title: "Paul Griffiths"
 
 - Paul E Griffiths (1989). <a href="https://doi.org/10/bpv5n6">Folk, Functional &amp; Neurochemical Aspects of Mood.</a>. <i>Philosophical Psychology, 2(1), 17-30</i>. doi:10/bpv5n6
 - Paul E Griffiths (1989). <a href="https://doi.org/10/cp8vk7">The Degeneration of the Cognitive Theory of Emotion.</a>. <i>Philosophical Psychology, 2 (3), 297-313</i>. doi:10/cp8vk7
+
+### Undated
+
+- Paul E. Griffiths (n.d.). What Are Biological Sexes?.
 
 <!-- TMB-PUBS-END -->

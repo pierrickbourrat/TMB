@@ -11,7 +11,7 @@ title: "Joshua Christie"
 
 ### 2023
 
-- Joshua R Christie, Zachary Wilkinson, Stefan A Gawronski, Paul E Griffiths (2023). <a href="https://www.bloomsburycollections.com/monograph-detail?docid=b-9781350281554&amp;pdfid=9781350281554.ch-002.pdf&amp;tocid=b-9781350281554-chapter2">Concepts of function in biology and biomedicine</a>. <i>Advances in Experimental Philosophy of Medicine, 31-50</i>.
+- Joshua R Christie, Zachary Wilkinson, Stefan A Gawronski, Paul E Griffiths (2023). Concepts of function in biology and biomedicine. <i>Advances in Experimental Philosophy of Medicine, 31-50</i>.
 
 ### 2022
 

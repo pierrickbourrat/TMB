@@ -21,12 +21,12 @@ title: "Wesley Fang"
 ### 2021
 
 - Wei Fang (2021). <a href="https://doi.org/10.4324/9781003148029">The Explanatory Autonomy of the Biological Sciences</a>. <i>Routledge</i>. doi:10.4324/9781003148029
-- Wei Fang (2021). <a href="https://doi.org/10.1086/715081">Towards Mechanism 2.1: A Dynamic Causal Approach</a>. <i>Philosophy of Science, 88(5), 796-809</i>.
+- Wei Fang (2021). Towards Mechanism 2.1: A Dynamic Causal Approach. <i>Philosophy of Science, 88(5), 796-809</i>.
 
 ### 2020
 
-- Wei Fang (2020). <a href="https://journals.sagepub.com/doi/abs/10.1177/0048393120917633">Multilevel Modeling and the Explanatory Autonomy of Psychology</a>. <i>Philosophy of the Social Sciences, 50(3), 175 –194</i>.
-- Wei Fang (2020). <a href="https://www.journals.uchicago.edu/doi/abs/10.1086/709733?journalCode=phos">Multiple realization in systems biology</a>. <i>Philosophy of Science, 87(4), 663–684</i>.
+- Wei Fang (2020). Multilevel Modeling and the Explanatory Autonomy of Psychology. <i>Philosophy of the Social Sciences, 50(3), 175 –194</i>.
+- Wei Fang (2020). Multiple realization in systems biology. <i>Philosophy of Science, 87(4), 663–684</i>.
 
 ### 2019
 

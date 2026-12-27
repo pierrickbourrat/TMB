@@ -40,7 +40,7 @@ title: "Carl Brusse"
 ### 2019
 
 - Carl Brusse (2019). <a href="https://doi.org/10.1086/703622">Cognitive Gadgets: The Cultural Evolution of Thinking by Cecilia Heyes</a>. <i>The Quarterly Review of Biology, 94(2), 231-231</i>. doi:10.1086/703622
-- Carl Joseph Brusse, Kim Sterelny (2019). <a href="http://www.thebsps.org/2019/08/brusseandsterelnyonbirch/">Jonathan Birch, ‘The Philosophy of Social Evolution’ // Reviewed by Brusse &amp; Sterelny</a>. <i>BJPS Review of Books</i>.
+- Carl Joseph Brusse, Kim Sterelny (2019). Jonathan Birch, ‘The Philosophy of Social Evolution’ // Reviewed by Brusse &amp; Sterelny. <i>BJPS Review of Books</i>.
 
 ### 2018
 
@@ -63,6 +63,6 @@ title: "Carl Brusse"
 
 ### 2013
 
-- Carl J. Brusse, Laurann E. Yen (2013). <a href="http://www.biomedcentral.com/1471-2296/14/116">Preferences, predictions and patient enablement: a preliminary study</a>. <i>BMC family practice, 14(1), 116</i>.
+- Carl J. Brusse, Laurann E. Yen (2013). Preferences, predictions and patient enablement: a preliminary study. <i>BMC family practice, 14(1), 116</i>.
 
 <!-- TMB-PUBS-END -->

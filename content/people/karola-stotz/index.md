@@ -21,7 +21,7 @@ title: "Karola Stotz"
 ### 2017
 
 - Karola Stotz, Paul E Griffiths, Sara Imari Walker, Paul Davies, George Ellis (2017). Biological Information, causality and specificity – an intimate relationship. <i>From Matter to Life: Information and Causality, 366-390</i>.
-- Arnaud Pocheville, Paul E. Griffiths, Karola Stotz, Hannes Leitgeb, Ilkka Niiniluoto,, Elliott Sober, Seppälä, Päivi (2017). <a href="https://arnaud.pocheville.science/publication/pocheville_comparing_2017/">Comparing causes – an information-theoretic approach to specificity, proportionality and stability</a>. <i>College Publications, 260-275</i>.
+- Arnaud Pocheville, Paul E. Griffiths, Karola Stotz, Hannes Leitgeb, Ilkka Niiniluoto,, Elliott Sober, Seppälä, Päivi (2017). Comparing causes – an information-theoretic approach to specificity, proportionality and stability. <i>College Publications, 260-275</i>.
 - Karola Stotz, Paul E. Griffiths (2017). Genetic, epigenetic and exogenetic information. <i>Routledge Handbook of Evolution and Philosophy</i>.
 - Karola Stotz (2017). <a href="https://doi.org/10/gd2zfq">Why developmental niche construction is not selective niche construction: and why it matters</a>. <i>Interface Focus, 7(5), 2-10</i>. doi:10/gd2zfq
 
@@ -37,7 +37,7 @@ title: "Karola Stotz"
 
 ### 2014
 
-- Michael, Crowley,Stephen, Eigenbrode, Sanford D., Wulfhorst, J.D O’Rourke, Paul E Griffiths, Karola Stotz (2014). <a href="https://doi.org/10.4135/9781483352947">Conceptual Barriers to Interdisciplinary Communication: When does ambiguity matter?</a>. <i>Enhancing Communication &amp; Collaboration in Interdisciplinary Research</i>.
+- Michael, Crowley,Stephen, Eigenbrode, Sanford D., Wulfhorst, J.D O’Rourke, Paul E Griffiths, Karola Stotz (2014). Conceptual Barriers to Interdisciplinary Communication: When does ambiguity matter?. <i>Enhancing Communication &amp; Collaboration in Interdisciplinary Research</i>.
 - Karola Stotz (2014). <a href="https://doi.org/10.3389/fpsyg.2014.00908">Extended evolutionary psychology: the importance of transgenerational developmental plasticity</a>. <i>Frontiers in Psychology, 5</i>. doi:10.3389/fpsyg.2014.00908
 
 ### 2013
@@ -96,7 +96,7 @@ title: "Karola Stotz"
 - Paul E Griffiths, Karola Stotz (2004). Do Genes Exist?. <i>Genomics Network: The Newsletter of the ESRC Genomics Network, 1(1), 6-7</i>.
 - Karola Stotz, Paul E Griffiths (2004). <a href="https://doi.org/10/djxnks">Genes: Philosophical analyses put to the test</a>. <i>History and Philosophy of the Life Sciences, 26(1), 5-28</i>. doi:10/djxnks
 - Karola Stotz, Paul E Griffiths, Rob Knight (2004). <a href="https://doi.org/10.1016/j.shpsc.2004.09.005">How scientists conceptualise genes: An empirical study</a>. <i>Studies in History &amp; Philosophy of Biological and Biomedical Sciences, 35(4), 647-673</i>. doi:10.1016/j.shpsc.2004.09.005
-- Karola Stotz (2004). <a href="http://www.jstor.org/stable/23333377">Introduction</a>. <i>History and Philosophy of the Life Sciences, 26(1), 3-3</i>.
+- Karola Stotz (2004). Introduction. <i>History and Philosophy of the Life Sciences, 26(1), 3-3</i>.
 - Karola Stotz (2004). Review of Genes by Graham Gordon. <i>Isis</i>.
 
 ### 2003

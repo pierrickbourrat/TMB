@@ -31,12 +31,12 @@ title: "Axel Constant"
 
 ### 2019
 
-- Casper Hesp, Maxwell Ramstead, Axel Constant, Michael Kirchhoff, Karl Friston (2019). <a href="https://link.springer.com/chapter/10.1007%2F978-3-030-00075-2_7">A Multi-scale View of the Emergent Complexity of Life: A Free-Energy Proposal</a>. <i>Evolution, Development and Complexity</i>.
+- Casper Hesp, Maxwell Ramstead, Axel Constant, Michael Kirchhoff, Karl Friston (2019). A Multi-scale View of the Emergent Complexity of Life: A Free-Energy Proposal. <i>Evolution, Development and Complexity</i>.
 - Maxwell Ramstead, Micheal Kirchhoff, Axel Constant, Karl Friston (2019). <a href="https://doi.org/10.1007/s11229-019-02115-x">Multiscale integration: beyond internalism and externalism</a>. <i>Synthese</i>. doi:10.1007/s11229-019-02115-x
 - Axel Constant, Maxwell Ramstead, Samuel Veissière, Karl Friston (2019). <a href="https://doi.org/10.3389/fpsyg.2019.00679">Regimes of Expectations: An Active Inference Model of Social Conformity and Human Decision Making</a>. <i>Front. Psychol.</i>. doi:10.3389/fpsyg.2019.00679
 - Samuel Veissière, Axel Constant, Maxwell Ramstead, Karl Friston, Laurence Kirmayer (2019). <a href="https://doi.org/10.1017/S0140525X19001213">Thinking Through Other Minds: A Variational Approach to Cognition and Culture</a>. <i>Behavioral and Brain Sciences</i>. doi:10.1017/S0140525X19001213
 - Paul Badcock, Axel Constant, Maxwell Ramstead (2019). Tinkering with cognitive gadgets: Cultural evolutionary psychology meets active inference. <i>Behavioral and Brain Sciences</i>.
-- Maxwell Ramstead*, Axel Constant*, Paul Badcock, Karl Friston (2019). <a href="https://doi.org/10.1016/j.plrev.2018.12.002">Variational ecology and the physics of sentient systems</a>. <i>Physics of Life Reviews</i>. doi:10.1016/j.plrev.2018.12.002
+- Maxwell Ramstead\*, Axel Constant\*, Paul Badcock, Karl Friston (2019). <a href="https://doi.org/10.1016/j.plrev.2018.12.002">Variational ecology and the physics of sentient systems</a>. <i>Physics of Life Reviews</i>. doi:10.1016/j.plrev.2018.12.002
 
 ### 2018
 
