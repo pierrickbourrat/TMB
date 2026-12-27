@@ -53,7 +53,7 @@ a[href="https://hugoblox.com"]{display:none!important}
 .profile-role{font-size:1.35rem;font-weight:700;margin:0 0 .25rem}
 .profile-org{font-size:1.05rem;opacity:.8;margin:0 0 .9rem}
 .profile-links{display:flex;gap:.5rem;flex-wrap:wrap}
-.profile-link{border:1px solid rgba(127,127,127,.45);border-radius:9999px;padding:.32rem .85rem;font-size:.92rem;text-decoration:none!important}
+.profile-link{display:inline-flex;align-items:center;gap:.45rem;border:1px solid rgba(127,127,127,.45);border-radius:9999px;padding:.32rem .85rem;font-size:.92rem;text-decoration:none!important}
 .profile-link:hover{background:rgba(127,127,127,.15)}
 .person-card{position:relative;cursor:pointer}.person-card h4 a::after{content:'';position:absolute;inset:0}.person-card a:not(h4 a),.person-card .network-icon{position:relative;z-index:2}
 .profile-cols{display:grid;grid-template-columns:1fr 1.4fr;gap:2rem;margin-top:2rem}
@@ -64,3 +64,5 @@ a[href="https://hugoblox.com"]{display:none!important}
 .edu-course{display:block;font-weight:600}
 .edu-inst{display:block;opacity:.8;font-size:.95rem}
 @media(max-width:640px){.profile-head{flex-direction:column;text-align:center;justify-content:center}.profile-links{justify-content:center}.profile-cols{grid-template-columns:1fr}}
+
+.profile-link i{font-size:1.08em;line-height:1}
