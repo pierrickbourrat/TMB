@@ -8,14 +8,14 @@ title: "Publications"
 
 Publications by group members, 2022–2026.
 
-## 2026
+<h3 style="font-size:1.25rem;margin-top:1.5rem">2026</h3>
 
 - Pierrick Bourrat, Andrew B Barron (2026). <a href="https://doi.org/10.1093/biosci/biag030">Agency, goal directedness, and the levels of biological organization</a>. <i>BioScience, 76(8), 744-752</i>. doi:10.1093/biosci/biag030
 - Paul E. Griffiths (2026). <a href="https://doi.org/10.1007/s11016-026-01126-y">In Praise of Mary Hesse</a>. <i>Metascience, 35(2), 32</i>. doi:10.1007/s11016-026-01126-y
 - Pierrick Bourrat (2026). <a href="https://doi.org/10.1007/s10539-026-10031-x">Three kinds of equivalence for levels of selection: an information-based approach</a>. <i>Biology &amp; Philosophy, 41(4), 29</i>. doi:10.1007/s10539-026-10031-x
 - Daniel J B Smith, Guilhem Doulcier, Pierrick Bourrat, Peter Takacs, Joanna Masel (2026). <a href="https://doi.org/10.1093/genetics/iyag090">Why there are so many definitions of fitness in models</a>. <i>Genetics, 233(3), iyag090</i>. doi:10.1093/genetics/iyag090
 
-## 2025
+<h3 style="font-size:1.25rem;margin-top:1.5rem">2025</h3>
 
 - Andrew J. Roberts, Pierrick Bourrat (2025). <a href="https://doi.org/10.1007/s13164-024-00733-0">Are Biology Experts and Novices Function Pluralists?</a>. <i>Review of Philosophy and Psychology, 16(2), 725-743</i>. doi:10.1007/s13164-024-00733-0
 - Paul E. Griffiths, Hamish G. Spencer (2025). <a href="https://doi.org/10.1016/j.cub.2025.02.024">Biology should not dispense with sexes</a>. <i>Current Biology, 35(7), R244-R248</i>. doi:10.1016/j.cub.2025.02.024
@@ -25,7 +25,7 @@ Publications by group members, 2022–2026.
 - Pierrick Bourrat (2025). <a href="https://doi.org/10.1007/s10670-023-00749-5">Moving Past Conventionalism About Multilevel Selection</a>. <i>Erkenntnis, 90(4), 1363-1376</i>. doi:10.1007/s10670-023-00749-5
 - Pierrick Bourrat (2025). <a href="https://doi.org/10.1007/s11229-024-04880-w">Reproducees, reproducers, and Darwinian individuals</a>. <i>Synthese, 205(2), 62</i>. doi:10.1007/s11229-024-04880-w
 
-## 2024
+<h3 style="font-size:1.25rem;margin-top:1.5rem">2024</h3>
 
 - Pierrick Bourrat (2024). <a href="https://doi.org/10.1007/s13194-023-00566-1">Adding causality to the information-theoretic perspective on individuality</a>. <i>European Journal for Philosophy of Science, 14(1), 9</i>. doi:10.1007/s13194-023-00566-1
 - Peter Takacs, Pierrick Bourrat (2024). <a href="https://doi.org/10.1007/s13752-024-00455-7">Context Matters: A Response to Autzen and Okasha’s Reply to Takacs and Bourrat</a>. <i>Biological Theory</i>. doi:10.1007/s13752-024-00455-7
@@ -40,7 +40,7 @@ Publications by group members, 2022–2026.
 - Pierrick Bourrat, Paul E Griffiths (2024). <a href="https://doi.org/10.1086/716543">The idea of mismatch in evolutionary medicine</a>. <i>The British Journal For The Philosophy of Science, 75(4), 921-946</i>. doi:10.1086/716543
 - Paul E. Griffiths, Hamish G. Spencer (2024). <a href="https://doi.org/10.1038/d41586-024-02248-1">To explain sex, look to evolution</a>. <i>Nature, 631(8020), 275-275</i>. doi:10.1038/d41586-024-02248-1
 
-## 2023
+<h3 style="font-size:1.25rem;margin-top:1.5rem">2023</h3>
 
 - Pierrick Bourrat (2023). <a href="https://doi.org/10.1007/s10539-023-09917-x">A coarse-graining account of individuality: how the emergence of individuals represents a summary of lower-level evolutionary processes</a>. <i>Biology &amp; Philosophy, 38(4), 33</i>. doi:10.1007/s10539-023-09917-x
 -  (2023). Artificial wombs and animal sex — philosophers weigh in on brave new futures.
@@ -50,7 +50,7 @@ Publications by group members, 2022–2026.
 - Pierrick Bourrat (2023). <a href="https://doi.org/10.1007/s11229-023-04285-1">Multilevel selection 1, multilevel selection 2, and the Price equation: a reappraisal</a>. <i>Synthese, 202(3), 72</i>. doi:10.1007/s11229-023-04285-1
 - Christopher Lean, Christopher Jones (2023). The Evolution of Multispecies Populations: A Multilevel Perspective. <i>Biology and Philosophy, 38(40)</i>.
 
-## 2022
+<h3 style="font-size:1.25rem;margin-top:1.5rem">2022</h3>
 
 - Joshua R. Christie, Carl Brusse, Pierrick Bourrat, Peter Takacs, Paul E. Griffiths (2022). <a href="https://doi.org/10.1080/24740500.2024.2370630">Are Biological Traits Explained by Their ‘Selected Effect’ Functions?</a>. <i>Australasian Philosophical Review, 6(4), 335-359</i>. doi:10.1080/24740500.2024.2370630
 - Pierrick Bourrat, Mathieu Charbonneau (2022). Grains of description in biological and cultural transmission. <i>Journal of Cognition and Culture</i>.

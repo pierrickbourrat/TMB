@@ -12,20 +12,20 @@ title: "Pierrick Bourrat"
 
 <!-- TMB-PUBS-START -->
 
-## Publications
+<h2 style="font-size:2rem;margin-top:2.5rem">Publications</h2>
 
-### Forthcoming
+<h3 style="font-size:1.25rem;margin-top:1.5rem">Forthcoming</h3>
 
 - Riin Kõiv, Pierrick Bourrat (forthcoming). Is evidence regarding population level genetic causation also evidence regarding individual-level genetic causation?. <i>Studies in History and Philosophy of Science</i>.
 - Pierrick Bourrat (forthcoming). Some Personal Reflexions on Lloyd&#x27;s Contributions in the Units of Selection Debate. <i>Essays in Honor of Elisabeth Lloyd</i>.
 
-### 2026
+<h3 style="font-size:1.25rem;margin-top:1.5rem">2026</h3>
 
 - Pierrick Bourrat, Andrew B Barron (2026). <a href="https://doi.org/10.1093/biosci/biag030">Agency, goal directedness, and the levels of biological organization</a>. <i>BioScience, 76(8), 744-752</i>. doi:10.1093/biosci/biag030
 - Pierrick Bourrat (2026). <a href="https://doi.org/10.1007/s10539-026-10031-x">Three kinds of equivalence for levels of selection: an information-based approach</a>. <i>Biology &amp; Philosophy, 41(4), 29</i>. doi:10.1007/s10539-026-10031-x
 - Daniel J B Smith, Guilhem Doulcier, Pierrick Bourrat, Peter Takacs, Joanna Masel (2026). <a href="https://doi.org/10.1093/genetics/iyag090">Why there are so many definitions of fitness in models</a>. <i>Genetics, 233(3), iyag090</i>. doi:10.1093/genetics/iyag090
 
-### 2025
+<h3 style="font-size:1.25rem;margin-top:1.5rem">2025</h3>
 
 - Andrew J. Roberts, Pierrick Bourrat (2025). <a href="https://doi.org/10.1007/s13164-024-00733-0">Are Biology Experts and Novices Function Pluralists?</a>. <i>Review of Philosophy and Psychology, 16(2), 725-743</i>. doi:10.1007/s13164-024-00733-0
 - Pierrick Bourrat (2025). <a href="https://doi.org/10.1086/719118">Evolutionary Transitions in Individuality by Endogenization of Scaffolded Properties</a>. <i>The British Journal for the Philosophy of Science, 76(2), 269-294</i>. doi:10.1086/719118
@@ -33,7 +33,7 @@ title: "Pierrick Bourrat"
 - Pierrick Bourrat (2025). <a href="https://doi.org/10.1007/s10670-023-00749-5">Moving Past Conventionalism About Multilevel Selection</a>. <i>Erkenntnis, 90(4), 1363-1376</i>. doi:10.1007/s10670-023-00749-5
 - Pierrick Bourrat (2025). <a href="https://doi.org/10.1007/s11229-024-04880-w">Reproducees, reproducers, and Darwinian individuals</a>. <i>Synthese, 205(2), 62</i>. doi:10.1007/s11229-024-04880-w
 
-### 2024
+<h3 style="font-size:1.25rem;margin-top:1.5rem">2024</h3>
 
 - Pierrick Bourrat (2024). <a href="https://doi.org/10.1007/s13194-023-00566-1">Adding causality to the information-theoretic perspective on individuality</a>. <i>European Journal for Philosophy of Science, 14(1), 9</i>. doi:10.1007/s13194-023-00566-1
 - Peter Takacs, Pierrick Bourrat (2024). <a href="https://doi.org/10.1007/s13752-024-00455-7">Context Matters: A Response to Autzen and Okasha’s Reply to Takacs and Bourrat</a>. <i>Biological Theory</i>. doi:10.1007/s13752-024-00455-7
@@ -47,12 +47,12 @@ title: "Pierrick Bourrat"
 - Guilhem Doulcier, Peter Takacs, Katrin Hammerschmidt, Pierrick Bourrat (2024). <a href="https://doi.org/10.1038/s41467-024-50625-1">Stability of ecologically scaffolded traits during evolutionary transitions in individuality</a>. <i>Nature Communications, 15(1), 6566</i>. doi:10.1038/s41467-024-50625-1
 - Pierrick Bourrat, Paul E Griffiths (2024). <a href="https://doi.org/10.1086/716543">The idea of mismatch in evolutionary medicine</a>. <i>The British Journal For The Philosophy of Science, 75(4), 921-946</i>. doi:10.1086/716543
 
-### 2023
+<h3 style="font-size:1.25rem;margin-top:1.5rem">2023</h3>
 
 - Pierrick Bourrat (2023). <a href="https://doi.org/10.1007/s10539-023-09917-x">A coarse-graining account of individuality: how the emergence of individuals represents a summary of lower-level evolutionary processes</a>. <i>Biology &amp; Philosophy, 38(4), 33</i>. doi:10.1007/s10539-023-09917-x
 - Pierrick Bourrat (2023). <a href="https://doi.org/10.1007/s11229-023-04285-1">Multilevel selection 1, multilevel selection 2, and the Price equation: a reappraisal</a>. <i>Synthese, 202(3), 72</i>. doi:10.1007/s11229-023-04285-1
 
-### 2022
+<h3 style="font-size:1.25rem;margin-top:1.5rem">2022</h3>
 
 - Joshua R. Christie, Carl Brusse, Pierrick Bourrat, Peter Takacs, Paul E. Griffiths (2022). <a href="https://doi.org/10.1080/24740500.2024.2370630">Are Biological Traits Explained by Their ‘Selected Effect’ Functions?</a>. <i>Australasian Philosophical Review, 6(4), 335-359</i>. doi:10.1080/24740500.2024.2370630
 - Pierrick Bourrat, Mathieu Charbonneau (2022). Grains of description in biological and cultural transmission. <i>Journal of Cognition and Culture</i>.
@@ -60,7 +60,7 @@ title: "Pierrick Bourrat"
 - Qiaoying Lu, Pierrick Bourrat (2022). <a href="https://doi.org/10.1016/j.shpsa.2022.05.005">On the causal interpretation of heritability from a structural causal modeling perspective</a>. <i>Studies in History and Philosophy of Science, 94, 87-98</i>. doi:10.1016/j.shpsa.2022.05.005
 - Peter Takacs, Pierrick Bourrat (2022). <a href="https://doi.org/10.1007/s10539-022-09843-4">The arithmetic mean of what? A Cautionary Tale about the Use of the Geometric Mean as a Measure of Fitness</a>. <i>Biology &amp; Philosophy, 37(2), 12</i>. doi:10.1007/s10539-022-09843-4
 
-### 2021
+<h3 style="font-size:1.25rem;margin-top:1.5rem">2021</h3>
 
 - Pierrick Bourrat, Guilhem Doulcier, Caroline J. Rose, Paul B. Rainey, Katrin Hammerschmidt (2021). <a href="https://doi.org/10.1101/2021.09.01.458526">Beyond Fitness Decoupling: Tradeoff-breaking during Evolutionary Transitions in Individuality</a>. <i>2021.09.01.458526</i>. doi:10.1101/2021.09.01.458526
 - Pierrick Bourrat (2021). Facts, Conventions, and the Levels of Selection.
@@ -72,13 +72,13 @@ title: "Pierrick Bourrat"
 - Guilhem Doulcier, Peter Takacs, Pierrick Bourrat (2021). <a href="https://doi.org/10.1002/bies.202000157">Taming fitness: Organism-environment interdependencies preclude long-term fitness forecasting</a>. <i>BioEssays, 43(1), 2000157</i>. doi:10.1002/bies.202000157
 - Pierrick Bourrat (2021). <a href="https://doi.org/10.1007/s11229-019-02307-5">Transitions in evolution: a formal analysis</a>. <i>Synthese, 198(4), 3699-3731</i>. doi:10.1007/s11229-019-02307-5
 
-### 2020
+<h3 style="font-size:1.25rem;margin-top:1.5rem">2020</h3>
 
 - Pierrick Bourrat (2020). <a href="https://doi.org/10.1086/710517">Causation and SNP Heritability</a>. <i>Philosophy of Science, 710517</i>. doi:10.1086/710517
 - Andrew J. Black, Pierrick Bourrat, Paul B. Rainey (2020). <a href="https://doi.org/10.1038/s41559-019-1086-9">Ecological scaffolding and the evolution of individuality</a>. <i>Nature Ecology &amp; Evolution, 4, 426-436</i>. doi:10.1038/s41559-019-1086-9
 - Pierrick Bourrat (2020). <a href="https://doi.org/10.1016/j.shpsa.2019.03.003">Natural selection and the reference grain problem</a>. <i>Studies in History and Philosophy of Science Part A, 80, 1-8</i>. doi:10.1016/j.shpsa.2019.03.003
 
-### 2019
+<h3 style="font-size:1.25rem;margin-top:1.5rem">2019</h3>
 
 - Todd K. Shackelford, Viviana A. Weekes-Shackelford, Pierrick Bourrat (2019). <a href="https://doi.org/10.1007/978-3-319-16999-6_2106-1">Adaptations: Product of evolution</a>. <i>Springer International Publishing, 1-4</i>. doi:10.1007/978-3-319-16999-6_2106-1
 - Pierrick Bourrat (2019). <a href="https://doi.org/10.1007/s13752-019-00329-3">Evolution is About Populations, But Its Causes are About Individuals</a>. <i>Biological Theory, 14(4), 254-266</i>. doi:10.1007/s13752-019-00329-3
@@ -89,7 +89,7 @@ title: "Pierrick Bourrat"
 - Pierrick Bourrat (2019). <a href="https://doi.org/10.1007/s10539-018-9654-y">On Calcott’s permissive and instructive cause distinction</a>. <i>Biology &amp; Philosophy, 34(1), 1</i>. doi:10.1007/s10539-018-9654-y
 - Pierrick Bourrat (2019). <a href="https://doi.org/10.1007/s13194-018-0224-6">Variation of information as a measure of one-to-one causal specificity</a>. <i>European Journal for Philosophy of Science, 9(1), 11</i>. doi:10.1007/s13194-018-0224-6
 
-### 2018
+<h3 style="font-size:1.25rem;margin-top:1.5rem">2018</h3>
 
 - Pierrick Bourrat (2018). <a href="https://doi.org/10.1002/bies.201800178">Have causal claims about the gut microbiome been over-hyped?</a>. <i>BioEssays, 40(12), 1800178</i>. doi:10.1002/bies.201800178
 - Pierrick Bourrat, Paul E. Griffiths (2018). <a href="https://doi.org/10/gd2zft">Multispecies individuals</a>. <i>History and Philosophy of the Life Sciences, 40(2)</i>. doi:10/gd2zft
@@ -97,7 +97,7 @@ title: "Pierrick Bourrat"
 - John S. Wilkins, Pierrick Bourrat, Edward N. Zalta (2018). Replication and reproduction. <i>Metaphysics Research Lab, Stanford University</i>.
 - Qiaoying Lu, Pierrick Bourrat (2018). <a href="https://doi.org/10.1093/bjps/axw035">The evolutionary gene and the extended evolutionary synthesis</a>. <i>The British Journal For The Philosophy Of Science, 69(3), 775–800</i>. doi:10.1093/bjps/axw035
 
-### 2017
+<h3 style="font-size:1.25rem;margin-top:1.5rem">2017</h3>
 
 - Pierrick Bourrat, Qiaoying Lu (2017). <a href="https://doi.org/10/gd2zfv">Dissolving the missing heritability problem</a>. <i>Philosophy of Science, 84(5), 1055-1067</i>. doi:10/gd2zfv
 - Pierrick Bourrat (2017). Explaining drift from a deterministic setting. <i>Biological Theory, 12(1), 27-38</i>.
@@ -106,12 +106,12 @@ title: "Pierrick Bourrat"
 - Pierrick Bourrat (2017). Review of Michaelis Michael &quot;Evolution by Natural Selection&quot;. <i>Australasian Journal of Philosophy, 95(4)</i>.
 - Pierrick Bourrat, Qiaoying Lu, Eva Jablonka (2017). <a href="https://doi.org/10.1002/bies.201700067">Why the missing heritability might not be in the DNA</a>. <i>BioEssays, 39(7), n/a-n/a</i>. doi:10.1002/bies.201700067
 
-### 2016
+<h3 style="font-size:1.25rem;margin-top:1.5rem">2016</h3>
 
 - Pierrick Bourrat (2016). <a href="https://doi.org/10.1007/s10441-016-9280-5">Generalizing contextual analysis</a>. <i>Acta Biotheoretica, 64(2), 197-217</i>. doi:10.1007/s10441-016-9280-5
 - Pierrick Bourrat, Hugo Viciana, James Liddle, Todd K. Shackelford (2016). Supernatural beliefs and the evolution of cooperation. <i>Oxford Handbook of the Evolutionary Perspectives on Religion</i>.
 
-### 2015
+<h3 style="font-size:1.25rem;margin-top:1.5rem">2015</h3>
 
 - Pierrick Bourrat (2015). <a href="https://doi.org/10.1007/s13752-015-0210-6">Distinguishing natural selection from other evolutionary processes in the evolution of altruism</a>. <i>Biological Theory</i>. doi:10.1007/s13752-015-0210-6
 - Pierrick Bourrat (2015). <a href="https://doi.org/10.1093/bjps/axu015">How to read‘ heritability’ in the recipe approach to natural selection</a>. <i>The British Journal for the Philosophy of Science, 66(4), 883-903</i>. doi:10.1093/bjps/axu015
@@ -119,15 +119,15 @@ title: "Pierrick Bourrat"
 - Pierrick Bourrat (2015). <a href="https://doi.org/10/gd2zgb">Levels, time and fitness in evolutionary transitions in individuality</a>. <i>Philosophy &amp; Theory in Biology, 7</i>. doi:10/gd2zgb
 - Pierrick Bourrat, Thomas Heams, Philippe Huneman, Guillaume Lecointre, Marc Silberstein (2015). <a href="https://doi.org/10.1007/978-94-017-9014-7_36">Origins and evolution of religion from a Darwinian point of view: synthesis of different theories</a>. <i>Handbook of Evolutionary Thinking in the Sciences, 761-780</i>. doi:10.1007/978-94-017-9014-7_36
 
-### 2014
+<h3 style="font-size:1.25rem;margin-top:1.5rem">2014</h3>
 
 - Pierrick Bourrat (2014). <a href="https://doi.org/10/gd2zf9">From survivors to replicators: evolution by natural selection revisited</a>. <i>Biology &amp; Philosophy, 29(4), 517-538</i>. doi:10/gd2zf9
 
-### 2013
+<h3 style="font-size:1.25rem;margin-top:1.5rem">2013</h3>
 
 - Michael J. Duncan, Pierrick Bourrat, Jennifer DeBerardinis, Maureen A. O’Malley, Kostas Kampourakis (2013). <a href="https://doi.org/10.1007/978-94-007-6537-5_18">Small things, big consequences: Microbiological perspectives on biology</a>. <i>The Philosophy of Biology, 373-394</i>. doi:10.1007/978-94-007-6537-5_18
 
-### 2011
+<h3 style="font-size:1.25rem;margin-top:1.5rem">2011</h3>
 
 - Quentin D. Atkinson, Pierrick Bourrat (2011). <a href="https://doi.org/10/fp25vx">Beliefs about God, the afterlife and morality support the role of supernatural policing in human cooperation</a>. <i>Evolution and Human Behavior, 32(1), 41–49</i>. doi:10/fp25vx
 - Hugo Viciana, Pierrick Bourrat (2011). <a href="https://doi.org/10/b94rpb">Is God an adaptation? Essay Review on *The Evolution of God*, by Robert Wright</a>. <i>Philosophia, 39(2), 397-408</i>. doi:10/b94rpb

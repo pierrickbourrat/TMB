@@ -15,9 +15,9 @@ title: "Chris Lean"
 
 <!-- TMB-PUBS-START -->
 
-## Publications
+<h2 style="font-size:2rem;margin-top:2.5rem">Publications</h2>
 
-### 2023
+<h3 style="font-size:1.25rem;margin-top:1.5rem">2023</h3>
 
 - Armin Alimardani, Allan McCay, Christopher Lean (2023). Big Data, Behavioral Genetics and Risk of Future Offending. <i>Law, Technology and Humans</i>.
 - Christopher Lean, Christopher Jones (2023). The Evolution of Multispecies Populations: A Multilevel Perspective. <i>Biology and Philosophy, 38(40)</i>.
