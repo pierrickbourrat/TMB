@@ -1,0 +1,72 @@
+<!-- Publications by-year sidebar 2026-12-29: built in the browser from the
+     existing year headings (Forthcoming / YYYY) on /publications/ and on
+     member profiles with a Publications section. Content and the Zotero
+     sync markers are untouched; removing this file + the .pub-year-*
+     CSS in assets/css/custom.css removes the sidebar. -->
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var prose = document.querySelector('article main .prose[data-pagefind-body]');
+  if (!prose) return;
+  var isPubPage = /\/publications\/?$/.test(location.pathname);
+  var pubH2 = null;
+  prose.querySelectorAll('h2').forEach(function (h) {
+    if (h.textContent.trim() === 'Publications') pubH2 = h;
+  });
+  if (!isPubPage && !pubH2) return;
+
+  var years = [];
+  prose.querySelectorAll('h3').forEach(function (h) {
+    var label = h.textContent.trim();
+    if (!/^(Forthcoming|Undated|\d{4})$/.test(label)) return;
+    if (pubH2 && !(pubH2.compareDocumentPosition(h) & Node.DOCUMENT_POSITION_FOLLOWING)) return;
+    var count = 0, n = h.nextElementSibling;
+    while (n && !/^H[23]$/.test(n.tagName)) {
+      if (n.tagName === 'UL') count += n.querySelectorAll(':scope > li').length;
+      n = n.nextElementSibling;
+    }
+    years.push({ el: h, label: label, count: count });
+  });
+  if (years.length < 2) return;
+
+  var total = years.reduce(function (s, y) { return s + y.count; }, 0);
+  var aside = document.createElement('aside');
+  aside.className = 'pub-year-sidebar';
+  aside.setAttribute('aria-label', 'Publications by year');
+  var html = '<div class="pub-year-title">By year</div>' +
+    '<div class="pub-year-total">' + total + ' publications</div><ul>';
+  years.forEach(function (y) {
+    y.el.id = 'pub-year-' + y.label.toLowerCase();
+    y.el.classList.add('pub-year-heading');
+    html += '<li><a href="#' + y.el.id + '"><span>' + y.label +
+      '</span><span class="pub-year-count">' + y.count + '</span></a></li>';
+  });
+  aside.innerHTML = html + '</ul>';
+
+  // Wrap only the publications block (from the Publications h2 on profiles,
+  // from the first year heading on /publications/) in a sidebar+content grid.
+  var start = pubH2 || years[0].el;
+  var layout = document.createElement('div');
+  layout.className = 'pub-year-layout';
+  var content = document.createElement('div');
+  content.className = 'pub-year-content';
+  start.parentNode.insertBefore(layout, start);
+  layout.appendChild(aside);
+  layout.appendChild(content);
+  var node = start;
+  while (node) { var next = node.nextSibling; content.appendChild(node); node = next; }
+
+  // Highlight the year currently in view.
+  var links = {};
+  aside.querySelectorAll('a').forEach(function (a) { links[a.hash.slice(1)] = a; });
+  if ('IntersectionObserver' in window) {
+    var seen = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        aside.querySelectorAll('a.active').forEach(function (a) { a.classList.remove('active'); });
+        if (links[e.target.id]) links[e.target.id].classList.add('active');
+      });
+    }, { rootMargin: '-80px 0px -70% 0px' });
+    years.forEach(function (y) { seen.observe(y.el); });
+  }
+});
+</script>
