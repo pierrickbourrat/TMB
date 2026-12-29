@@ -29,16 +29,20 @@ document.addEventListener('DOMContentLoaded', function () {
   if (years.length < 2) return;
 
   var total = years.reduce(function (s, y) { return s + y.count; }, 0);
+  var max = Math.max.apply(null, years.map(function (y) { return y.count; }).concat([1]));
   var aside = document.createElement('aside');
   aside.className = 'pub-year-sidebar';
   aside.setAttribute('aria-label', 'Publications by year');
-  var html = '<div class="pub-year-title">By year</div>' +
-    '<div class="pub-year-total">' + total + ' publications</div><ul>';
+  var html = '<div class="pub-year-head"><div class="pub-year-title">By year</div>' +
+    '<div class="pub-year-total"><strong>' + total + '</strong><span>publications</span></div></div><ul>';
   years.forEach(function (y) {
     y.el.id = 'pub-year-' + y.label.toLowerCase();
     y.el.classList.add('pub-year-heading');
-    html += '<li><a href="#' + y.el.id + '"><span>' + y.label +
-      '</span><span class="pub-year-count">' + y.count + '</span></a></li>';
+    html += '<li><a href="#' + y.el.id + '" style="--w:' +
+      Math.max(8, Math.round(100 * y.count / max)) + '%">' +
+      '<span class="pub-year-dot"></span><span class="pub-year-label">' + y.label +
+      '</span><span class="pub-year-bar"><i></i></span>' +
+      '<span class="pub-year-count">' + y.count + '</span></a></li>';
   });
   aside.innerHTML = html + '</ul>';
 
@@ -55,6 +59,12 @@ document.addEventListener('DOMContentLoaded', function () {
   var node = start;
   while (node) { var next = node.nextSibling; content.appendChild(node); node = next; }
 
+  aside.querySelectorAll('a').forEach(function (a) {
+    a.addEventListener('click', function (ev) {
+      var t = document.getElementById(a.hash.slice(1));
+      if (t) { ev.preventDefault(); t.scrollIntoView({ behavior: 'smooth' }); history.replaceState(null, '', a.hash); }
+    });
+  });
   // Highlight the year currently in view.
   var links = {};
   aside.querySelectorAll('a').forEach(function (a) { links[a.hash.slice(1)] = a; });
@@ -63,7 +73,12 @@ document.addEventListener('DOMContentLoaded', function () {
       entries.forEach(function (e) {
         if (!e.isIntersecting) return;
         aside.querySelectorAll('a.active').forEach(function (a) { a.classList.remove('active'); });
-        if (links[e.target.id]) links[e.target.id].classList.add('active');
+        if (links[e.target.id]) {
+          links[e.target.id].classList.add('active');
+          var i = years.findIndex(function (y) { return y.el === e.target; });
+          aside.style.setProperty('--fill', (years.length > 1 ? 100 * i / (years.length - 1) : 100) + '%');
+          links[e.target.id].scrollIntoView({ block: 'nearest' });
+        }
       });
     }, { rootMargin: '-80px 0px -70% 0px' });
     years.forEach(function (y) { seen.observe(y.el); });
