@@ -10,14 +10,15 @@ Forthcoming and 2022–2026 publications by group members.
 
 <h3 style="font-size:1.25rem;margin-top:1.5rem">Forthcoming</h3>
 
+- Pierrick Bourrat (forthcoming). A reconstruction of Lloyd’s framework on Units of Selection. <i>Philosophy, Feminism, and Science: Critical Perspectives on the Work of Elisabeth A. Lloyd</i>.
 - Riin Kõiv, Pierrick Bourrat (forthcoming). Is evidence regarding population level genetic causation also evidence regarding individual-level genetic causation?. <i>Studies in History and Philosophy of Science</i>.
-- Pierrick Bourrat (forthcoming). Some Personal Reflexions on Lloyd&#x27;s Contributions in the Units of Selection Debate. <i>Essays in Honor of Elisabeth Lloyd</i>.
 
 <h3 style="font-size:1.25rem;margin-top:1.5rem">2026</h3>
 
 - Pierrick Bourrat, Andrew B Barron (2026). <a href="https://doi.org/10.1093/biosci/biag030">Agency, goal directedness, and the levels of biological organization</a>. <i>BioScience, 76(8), 744-752</i>. doi:10.1093/biosci/biag030
 - Paul E. Griffiths (2026). <a href="https://doi.org/10.1007/s11016-026-01126-y">In Praise of Mary Hesse</a>. <i>Metascience, 35(2), 32</i>. doi:10.1007/s11016-026-01126-y
 - Pierrick Bourrat (2026). <a href="https://doi.org/10.1007/s10539-026-10031-x">Three kinds of equivalence for levels of selection: an information-based approach</a>. <i>Biology &amp; Philosophy, 41(4), 29</i>. doi:10.1007/s10539-026-10031-x
+- Maximiliana Jewett Rifkin, Paul E. Griffiths (2026). <a href="https://doi.org/doi.org/10.59350/w2y6f-mbt48">Tomás Bogardus, The Nature of the Sexes</a>. <i>BJPS Review of Books</i>. doi:doi.org/10.59350/w2y6f-mbt48
 - Daniel J B Smith, Guilhem Doulcier, Pierrick Bourrat, Peter Takacs, Joanna Masel (2026). <a href="https://doi.org/10.1093/genetics/iyag090">Why there are so many definitions of fitness in models</a>. <i>Genetics, 233(3), iyag090</i>. doi:10.1093/genetics/iyag090
 
 <h3 style="font-size:1.25rem;margin-top:1.5rem">2025</h3>
@@ -36,6 +37,7 @@ Forthcoming and 2022–2026 publications by group members.
 - Peter Takacs, Pierrick Bourrat (2024). <a href="https://doi.org/10.1007/s13752-024-00455-7">Context Matters: A Response to Autzen and Okasha’s Reply to Takacs and Bourrat</a>. <i>Biological Theory</i>. doi:10.1007/s13752-024-00455-7
 - Guilhem Doulcier, Peter Takacs, Pierrick Bourrat (2024). <a href="https://doi.org/10.1017/psa.2023.162">Evolutionary Transitions in Individuality and Life Cycle Closure</a>. <i>Philosophy of Science, 1-19</i>. doi:10.1017/psa.2023.162
 - Pierrick Bourrat, Katie Deaven, Cristina Villegas (2024). <a href="https://doi.org/10.1007/s10539-024-09951-3">Evolvability: filling the explanatory gap between adaptedness and the long-term mathematical conception of fitness</a>. <i>Biology &amp; Philosophy, 39(4), 15</i>. doi:10.1007/s10539-024-09951-3
+- Arjuna Rajakumar, Luigi Pontieri, Ruyan Li, Rasmus Stenbak Larsen, Angelly Vásquez‐Correa, Johanne K. L. Frandsen, Ab Matteen Rafiqi, Guojie Zhang, Ehab Abouheif (2024). <a href="https://doi.org/10.1002/jez.b.23278">From Egg to Adult: A Developmental Table of the Ant Monomorium pharaonis</a>. <i>Journal of Experimental Zoology. Part B, Molecular and Developmental Evolution, 342(8), 557-585</i>. doi:10.1002/jez.b.23278
 - Peter Takacs, Guilhem Doulcier, Pierrick Bourrat (2024). <a href="https://doi.org/10.1017/psa.2023.161">From Fitness-Centered to Trait-Centered Explanations: What Evolutionary Transitions in Individuality Teach Us About Fitness</a>. <i>Philosophy of Science, 1-10</i>. doi:10.1017/psa.2023.161
 - Pierrick Bourrat (2024). <a href="https://doi.org/10.3998/ptpbio.5252">Independence and the Levels of Selection</a>. <i>Philosophy, Theory, and Practice in Biology, 16(3)</i>. doi:10.3998/ptpbio.5252
 - Pierrick Bourrat, Peter Takacs, Guilhem Doulcier, Matthew C. Nitschke, Andrew J. Black, Katrin Hammerschmidt, Paul B. Rainey (2024). <a href="https://doi.org/10.1002/ece3.70661">Individuality Through Ecology: Rethinking the Evolution of Complex Life From an Externalist Perspective</a>. <i>Ecology and Evolution, 14(12), e70661</i>. doi:10.1002/ece3.70661

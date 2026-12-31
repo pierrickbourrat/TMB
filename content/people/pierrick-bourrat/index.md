@@ -22,8 +22,8 @@ education: [{course: "PhD in Philosophy, 2015", institution: "The University of 
 
 <h3 style="font-size:1.25rem;margin-top:1.5rem">Forthcoming</h3>
 
+- Pierrick Bourrat (forthcoming). A reconstruction of Lloyd’s framework on Units of Selection. <i>Philosophy, Feminism, and Science: Critical Perspectives on the Work of Elisabeth A. Lloyd</i>.
 - Riin Kõiv, Pierrick Bourrat (forthcoming). Is evidence regarding population level genetic causation also evidence regarding individual-level genetic causation?. <i>Studies in History and Philosophy of Science</i>.
-- Pierrick Bourrat (forthcoming). Some Personal Reflexions on Lloyd&#x27;s Contributions in the Units of Selection Debate. <i>Essays in Honor of Elisabeth Lloyd</i>.
 
 <h3 style="font-size:1.25rem;margin-top:1.5rem">2026</h3>
 
@@ -86,10 +86,10 @@ education: [{course: "PhD in Philosophy, 2015", institution: "The University of 
 
 <h3 style="font-size:1.25rem;margin-top:1.5rem">2019</h3>
 
-- Todd K. Shackelford, Viviana A. Weekes-Shackelford, Pierrick Bourrat (2019). <a href="https://doi.org/10.1007/978-3-319-16999-6_2106-1">Adaptations: Product of evolution</a>. <i>Springer International Publishing, 1-4</i>. doi:10.1007/978-3-319-16999-6_2106-1
+- Pierrick Bourrat (2019). <a href="https://doi.org/10.1007/978-3-319-16999-6_2106-1">Adaptations: Product of evolution</a>. <i>Springer International Publishing, 1-4</i>. doi:10.1007/978-3-319-16999-6_2106-1
 - Pierrick Bourrat (2019). <a href="https://doi.org/10.1007/s13752-019-00329-3">Evolution is About Populations, But Its Causes are About Individuals</a>. <i>Biological Theory, 14(4), 254-266</i>. doi:10.1007/s13752-019-00329-3
 - Pierrick Bourrat (2019). <a href="https://doi.org/10.1007/s12064-019-00294-2">Evolutionary transitions in heritability and individuality</a>. <i>Theory in Biosciences, 138(2), 305-323</i>. doi:10.1007/s12064-019-00294-2
-- Pierrick Bourrat, Todd K. Shackelford, Viviana A. Weekes-Shackelford (2019). <a href="https://doi.org/10.1007/978-3-319-16999-6_1358-1">Genetic relatedness</a>. <i>Springer International Publishing, 1-4</i>. doi:10.1007/978-3-319-16999-6_1358-1
+- Pierrick Bourrat (2019). <a href="https://doi.org/10.1007/978-3-319-16999-6_1358-1">Genetic relatedness</a>. <i>Springer International Publishing, 1-4</i>. doi:10.1007/978-3-319-16999-6_1358-1
 - Pierrick Bourrat (2019). <a href="https://doi.org/10.1007/s11229-019-02484-3">Heritability, Causal Influence and Locality</a>. <i>Synthese, 198(7), 6689–6715</i>. doi:10.1007/s11229-019-02484-3
 - Pierrick Bourrat (2019). <a href="https://doi.org/10.1080/02698595.2019.1623485">In What Sense Can There Be Evolution by Natural Selection Without Perfect Inheritance?</a>. <i>International Studies in the Philosophy of Science, 32(1), 13-31</i>. doi:10.1080/02698595.2019.1623485
 - Pierrick Bourrat (2019). <a href="https://doi.org/10.1007/s10539-018-9654-y">On Calcott’s permissive and instructive cause distinction</a>. <i>Biology &amp; Philosophy, 34(1), 1</i>. doi:10.1007/s10539-018-9654-y
@@ -100,7 +100,7 @@ education: [{course: "PhD in Philosophy, 2015", institution: "The University of 
 - Pierrick Bourrat (2018). <a href="https://doi.org/10.1002/bies.201800178">Have causal claims about the gut microbiome been over-hyped?</a>. <i>BioEssays, 40(12), 1800178</i>. doi:10.1002/bies.201800178
 - Pierrick Bourrat, Paul E. Griffiths (2018). <a href="https://doi.org/10/gd2zft">Multispecies individuals</a>. <i>History and Philosophy of the Life Sciences, 40(2)</i>. doi:10/gd2zft
 - Pierrick Bourrat (2018). <a href="https://doi.org/10/gd2zfp">Natural selection and drift as individual-level causes of evolution</a>. <i>Acta Biotheoretica</i>. doi:10/gd2zfp
-- John S. Wilkins, Pierrick Bourrat, Edward N. Zalta (2018). Replication and reproduction. <i>Metaphysics Research Lab, Stanford University</i>.
+- John S. Wilkins, Pierrick Bourrat (2018). Replication and reproduction. <i>Metaphysics Research Lab, Stanford University</i>.
 - Qiaoying Lu, Pierrick Bourrat (2018). <a href="https://doi.org/10.1093/bjps/axw035">The evolutionary gene and the extended evolutionary synthesis</a>. <i>The British Journal For The Philosophy Of Science, 69(3), 775–800</i>. doi:10.1093/bjps/axw035
 
 <h3 style="font-size:1.25rem;margin-top:1.5rem">2017</h3>
@@ -115,7 +115,7 @@ education: [{course: "PhD in Philosophy, 2015", institution: "The University of 
 <h3 style="font-size:1.25rem;margin-top:1.5rem">2016</h3>
 
 - Pierrick Bourrat (2016). <a href="https://doi.org/10.1007/s10441-016-9280-5">Generalizing contextual analysis</a>. <i>Acta Biotheoretica, 64(2), 197-217</i>. doi:10.1007/s10441-016-9280-5
-- Pierrick Bourrat, Hugo Viciana, James Liddle, Todd K. Shackelford (2016). Supernatural beliefs and the evolution of cooperation. <i>Oxford Handbook of the Evolutionary Perspectives on Religion</i>.
+- Pierrick Bourrat, Hugo Viciana (2016). Supernatural beliefs and the evolution of cooperation. <i>Oxford Handbook of the Evolutionary Perspectives on Religion</i>.
 
 <h3 style="font-size:1.25rem;margin-top:1.5rem">2015</h3>
 
@@ -123,7 +123,7 @@ education: [{course: "PhD in Philosophy, 2015", institution: "The University of 
 - Pierrick Bourrat (2015). <a href="https://doi.org/10.1093/bjps/axu015">How to read‘ heritability’ in the recipe approach to natural selection</a>. <i>The British Journal for the Philosophy of Science, 66(4), 883-903</i>. doi:10.1093/bjps/axu015
 - Pierrick Bourrat (2015). <a href="https://doi.org/10/gdp82g">Levels of selection are artefacts of different fitness temporal measures</a>. <i>Ratio, 28(1), 40 - 50</i>. doi:10/gdp82g
 - Pierrick Bourrat (2015). <a href="https://doi.org/10/gd2zgb">Levels, time and fitness in evolutionary transitions in individuality</a>. <i>Philosophy &amp; Theory in Biology, 7</i>. doi:10/gd2zgb
-- Pierrick Bourrat, Thomas Heams, Philippe Huneman, Guillaume Lecointre, Marc Silberstein (2015). <a href="https://doi.org/10.1007/978-94-017-9014-7_36">Origins and evolution of religion from a Darwinian point of view: synthesis of different theories</a>. <i>Handbook of Evolutionary Thinking in the Sciences, 761-780</i>. doi:10.1007/978-94-017-9014-7_36
+- Pierrick Bourrat (2015). <a href="https://doi.org/10.1007/978-94-017-9014-7_36">Origins and evolution of religion from a Darwinian point of view: synthesis of different theories</a>. <i>Handbook of Evolutionary Thinking in the Sciences, 761-780</i>. doi:10.1007/978-94-017-9014-7_36
 
 <h3 style="font-size:1.25rem;margin-top:1.5rem">2014</h3>
 
@@ -131,7 +131,7 @@ education: [{course: "PhD in Philosophy, 2015", institution: "The University of 
 
 <h3 style="font-size:1.25rem;margin-top:1.5rem">2013</h3>
 
-- Michael J. Duncan, Pierrick Bourrat, Jennifer DeBerardinis, Maureen A. O’Malley, Kostas Kampourakis (2013). <a href="https://doi.org/10.1007/978-94-007-6537-5_18">Small things, big consequences: Microbiological perspectives on biology</a>. <i>The Philosophy of Biology, 373-394</i>. doi:10.1007/978-94-007-6537-5_18
+- Michael J. Duncan, Pierrick Bourrat, Jennifer DeBerardinis, Maureen A. O’Malley (2013). <a href="https://doi.org/10.1007/978-94-007-6537-5_18">Small things, big consequences: Microbiological perspectives on biology</a>. <i>The Philosophy of Biology, 373-394</i>. doi:10.1007/978-94-007-6537-5_18
 
 <h3 style="font-size:1.25rem;margin-top:1.5rem">2011</h3>
 
